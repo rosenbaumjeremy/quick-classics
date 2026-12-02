@@ -56,7 +56,7 @@ exactly as it is.
 
 ```json
 {"id": "day-N", "label": "Day N", "title": "...", "author": "...", "year": <first publication year>,
- "minutes": 10, "added": "<today YYYY-MM-DD>", "cards": [ ... ]}
+ "minutes": <words in the cards' text / 170, rounded>, "added": "<today YYYY-MM-DD>", "cards": [ ... ]}
 ```
 
 About 28–32 cards, together roughly the depth of a five-page professor's study. Each card has

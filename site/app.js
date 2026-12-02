@@ -117,6 +117,19 @@ function show(n){
   $("prev").disabled = cur === 0;
   $("next").textContent = cur === 0 ? "Start reading" : cur === deck.length - 1 ? "Back to library" : "Next idea";
 }
+// reader's text size, remembered on this device
+const SIZES = [0.9, 1, 1.15, 1.3, 1.5, 1.75, 2];
+let size = 1;
+try { const v = +localStorage.getItem("qc-size"); if (v >= 0 && v < SIZES.length && localStorage.getItem("qc-size") !== null) size = v; } catch(e) {}
+function setSize(n){
+  size = Math.max(0, Math.min(SIZES.length - 1, n));
+  $("app").style.setProperty("--fs", SIZES[size]);
+  $("smaller").disabled = size === 0; $("larger").disabled = size === SIZES.length - 1;
+  try { localStorage.setItem("qc-size", size); } catch(e) {}
+}
+$("smaller").onclick = () => setSize(size - 1);
+$("larger").onclick = () => setSize(size + 1);
+setSize(size);
 $("prev").onclick = () => show(cur - 1);
 $("next").onclick = () => cur === deck.length - 1 ? (location.hash = shelfHash()) : show(cur + 1);
 $("home").onclick = () => { location.hash = shelfHash(); };
