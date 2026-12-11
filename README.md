@@ -44,6 +44,12 @@ under the title). Kinds: `preview`, `lesson` (one per letter year, with the year
 
 `python scripts/check_lessons.py` checks all three shelves; ids must be unique across them.
 
+## Read aloud
+
+The reader's **Listen** button reads the current card with the device's own speech voices (no outside
+service), highlights the part being read and moves on to the next card until the deck ends; the speed
+chip (0.8×–1.7×) is remembered on the device. All of it is in `site/app.js` under "Read aloud".
+
 ## Run locally
 
 ```

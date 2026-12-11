@@ -117,3 +117,14 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--theme);outline-offs
 /* Buffett's Letters cards: a source line and a link to the original letter */
 .card .sub{font-size:calc(12px * var(--fs));font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-top:-8px}
 .card a.src{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* Read aloud: a Listen button beside Back/Next, a speed chip while reading, and the part being read lit up */
+.controls .listen{display:inline-flex;align-items:center;gap:7px;padding:0 16px}
+.controls .listen svg{width:18px;height:18px;flex:none}
+.controls .listen .i-stop{display:none}
+.controls .listen[aria-pressed="true"]{background:var(--lesson);border-color:var(--lesson);color:#fff}
+.controls .listen[aria-pressed="true"] .i-play{display:none}
+.controls .listen[aria-pressed="true"] .i-stop{display:block}
+.controls .rate{padding:0 12px;min-width:54px;font-variant-numeric:tabular-nums}
+.card .speaking{background:rgba(255,255,255,.16);box-shadow:0 0 0 6px rgba(255,255,255,.16);border-radius:6px;opacity:1;transition:background .2s,box-shadow .2s}
+@media (max-width:380px){.controls .listen span{display:none}.controls .listen{padding:0 14px}}

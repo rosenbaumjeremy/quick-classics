@@ -175,6 +175,84 @@ st.addEventListener("mousedown", e => { if (!e.target.closest(".save")) dragStar
 window.addEventListener("mousemove", e => dragMove(e.clientX, e.clientY, e));
 window.addEventListener("mouseup", e => dragEnd(e.clientX));
 
+// Read aloud: the browser's own speech voices read the current card, highlight the part being read,
+// then move on to the next card until the deck ends. Turning a card by hand restarts reading there.
+const TTS = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window ? window.speechSynthesis : null;
+const RATES = [0.8, 1, 1.2, 1.4, 1.7];
+let listening = false, gen = 0, rate = 1, voice = null, segs = [], segAt = 0;
+try { const r = +localStorage.getItem("qc-rate"); if (RATES.includes(r)) rate = r; } catch(e) {}
+function pickVoice(){
+  const vs = TTS.getVoices().filter(v => /^en(-|_|$)/i.test(v.lang));
+  const rank = v => (/natural|neural|premium|enhanced|siri/i.test(v.name) ? 0 : /google (us|uk) english|samantha|daniel|karen|moira/i.test(v.name) ? 1 : v.default ? 2 : 3)
+    + (/^en[-_](us|gb)/i.test(v.lang) ? 0 : 0.5);
+  voice = vs.sort((a, b) => rank(a) - rank(b))[0] || null;
+}
+// split long text into sentence-sized pieces: some browsers stop speaking after ~15 s in one go
+const chunks = t => (t.replace(/\s+/g, " ").trim().match(/[^.!?;:]+[.!?;:]*["”’)\]]*\s*|.+$/g) || [])
+  .reduce((a, s) => { const last = a[a.length - 1]; (last && (last + s).length < 180) ? a[a.length - 1] = last + s : a.push(s); return a; }, [])
+  .map(s => s.trim()).filter(Boolean);
+function mark(el){
+  cards.forEach(c => c.querySelectorAll(".speaking").forEach(x => x.classList.remove("speaking")));
+  if (el) { el.classList.add("speaking"); el.scrollIntoView({block: "nearest", behavior: "smooth"}); }
+}
+function cardSegments(i){
+  const sel = deck[i].k === "cover" ? "h2, .subtitle, .by" : "h2, .sub, blockquote, p, .pts li";
+  const out = [];
+  cards[i].querySelectorAll(sel).forEach(el => chunks(el.textContent).forEach(t => out.push({el, t})));
+  if (deck[i].k === "cover" && book) out.splice(out.length - 1, 1, {el: cards[i].querySelector(".by"), t: "By " + book.author + "."});
+  return out;
+}
+function speakSeg(g){
+  if (g !== gen || !listening) return;
+  if (segAt >= segs.length) {
+    if (cur < deck.length - 1) return show(cur + 1);   // show() starts reading the next card
+    return setListening(false);
+  }
+  const s = segs[segAt], u = new SpeechSynthesisUtterance(s.t);
+  if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = "en-US";
+  u.rate = rate;
+  u.onend = () => { if (g === gen) { segAt++; speakSeg(g); } };
+  // a real failure (no voice, blocked audio) stops reading rather than racing through the deck
+  u.onerror = e => { if (g === gen && e.error !== "interrupted" && e.error !== "canceled") setListening(false); };
+  mark(s.el);
+  TTS.speak(u);
+}
+function readFrom(i){
+  const g = ++gen;
+  segs = cardSegments(cur); segAt = i;
+  if (TTS.speaking || TTS.pending) { TTS.cancel(); setTimeout(() => speakSeg(g), 80); }
+  else speakSeg(g);   // first start must stay inside the tap for iPhone/iPad
+}
+function setListening(on){
+  listening = on && !!TTS && !!book;
+  if (!listening) { gen++; if (TTS) TTS.cancel(); mark(null); }
+  const b = $("listen");
+  b.setAttribute("aria-pressed", listening); b.setAttribute("aria-label", listening ? "Stop reading aloud" : "Read aloud");
+  b.title = b.getAttribute("aria-label"); b.querySelector("span").textContent = listening ? "Stop" : "Listen";
+  $("rate").hidden = !listening;
+  if (listening) readFrom(0);
+}
+if (TTS) {
+  $("listen").hidden = false;
+  pickVoice(); TTS.onvoiceschanged = pickVoice;
+  $("rate").textContent = rate + "×";
+  $("listen").onclick = () => setListening(!listening);
+  $("rate").onclick = () => {
+    rate = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
+    $("rate").textContent = rate + "×";
+    try { localStorage.setItem("qc-rate", rate); } catch(e) {}
+    if (listening) readFrom(segAt);   // pick up the current sentence at the new speed
+  };
+  // turning a card restarts reading on that card; leaving the deck stops it
+  const baseShow = show;
+  show = n => { const was = cur; baseShow(n); if (listening && (cur !== was || segAt >= segs.length)) readFrom(0); };
+  const baseClose = closeDeck;
+  closeDeck = s => { setListening(false); baseClose(s); };
+  const baseOpen = openDeck;
+  openDeck = l => { setListening(false); baseOpen(l); };
+  window.addEventListener("pagehide", () => setListening(false));
+}
+
 function route(){
   const id = location.hash.slice(1);
   const l = [...BOOKS.classics, ...BOOKS.nonfiction, ...BOOKS.buffett].find(x => x.id === id);

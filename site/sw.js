@@ -1,7 +1,7 @@
 "use strict";
 // Offline copy of the site. Online, files come from the network first (up to 4s) so new books
 // show up; the saved copy is the fallback. Add any new site file to SHELL.
-const CACHE = "quick-classics-v7";
+const CACHE = "quick-classics-v8";
 const SHELL = ["./", "index.html", "app.css", "app.js", "offline.js", "icon.svg", "apple-touch-icon.png",
   "icon-192.png", "icon-512.png", "manifest.webmanifest", "data/lessons.json", "data/nonfiction.json", "data/buffett.json"];
 
