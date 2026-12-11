@@ -1,0 +1,1248 @@
+[
+ {
+  "id": "buffett-1977-1984",
+  "title": "1977–1984: the foundations",
+  "author": "Warren Buffett",
+  "year": 1977,
+  "minutes": 5,
+  "span": "1977–1984",
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else from these years, remember this:",
+    "pts": [
+     {
+      "h": "Return on equity, not EPS",
+      "d": "retained capital lifts earnings by itself, so judge managers on returns."
+     },
+     {
+      "h": "Good business over cheap business",
+      "d": "the textile mill taught that turnarounds seldom turn."
+     },
+     {
+      "h": "Inflation is a hidden tax",
+      "d": "count wealth in what it buys, not in dollars."
+     },
+     {
+      "h": "Keep earnings only if they earn more",
+      "d": "a retained dollar must create at least a dollar of value."
+     }
+    ]
+   },
+   {
+    "k": "theme",
+    "t": "The foundations",
+    "b": "The early letters set out the whole method: return on equity, good businesses over cheap ones, and owner-minded managers. Each card is one year's letter: the lasting lessons, with that year's results and deals left out."
+   },
+   {
+    "k": "lesson",
+    "t": "1977 · Tailwinds beat talent",
+    "b": [
+     "Measure managers by return on equity, not by growth in earnings per share. Retained capital lifts earnings automatically, the way a forgotten savings account compounds.",
+     "A brilliant manager in a bad industry usually loses to the industry. Pick businesses with tailwinds.",
+     "Take less volume rather than follow competitors into foolish pricing. It goes against every institutional instinct, which is why it is rare.",
+     "Buy a stock as if you were buying the whole business: one you understand, with good long-term economics, honest and able managers, at a sensible price.",
+     "The stock market sometimes sells pieces of excellent companies far below what a buyer of the whole would pay. A minority stake in a well-run company can beat control.",
+     "Judge holdings by business results over years. A lower price on a business you still like is a chance to buy more."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1977.html"
+   },
+   {
+    "k": "lesson",
+    "t": "1978 · Buying beats building",
+    "b": [
+     "Commodity businesses with heavy capital needs earn poor returns unless supply is tight. Excess capacity pushes prices down to the cost of the marginal producer.",
+     "When you own a slice of a well-managed company, leave the managers alone. They know the job better than you.",
+     "Concentrate: buy in size when you believe in both the business and the price; skip small, half-hearted positions.",
+     "Lean operations keep finding costs to cut; bloated ones keep adding overhead.",
+     "Buying a good business is usually easier than building one."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1978.html",
+    "q": "\"it is easier to buy one than create one.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1979 · Turnarounds seldom turn",
+    "b": [
+     "If inflation plus taxes exceed your return on equity, you are getting poorer even while you save.",
+     "A good business at a fair price beats a poor business at a bargain price. Cheap assets do not fix bad economics; the textile mill proved it.",
+     "Act on a known problem early. Holding long bonds rather than selling at a loss was an expensive hesitation.",
+     "Do not keep changing strategy. A restaurant that flips between French cuisine and take-out chicken ends up with no regular customers.",
+     "Owners deserve a frank letter from the CEO, not a document polished by staff and consultants.",
+     "Centralize capital allocation; decentralize operations. Headquarters should be tiny."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1979.html",
+    "q": "\"Turnarounds seldom turn.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1980 · Count wealth in hamburgers",
+    "b": [
+     "Count wealth in purchasing power. Give up ten hamburgers today to get back eight after tax and inflation, and you earned nothing.",
+     "Retained earnings belong to you whether or not they show up in your reported profits. If a tree grows in a forest you partly own, part of the tree is yours.",
+     "Buying back stock far below its value enlarges every remaining owner's stake more cheaply than an acquisition.",
+     "Market forecasts tell you more about the forecaster than the future.",
+     "Prefer businesses that produce cash. Earnings that must all be reinvested just to stand still are a mirage.",
+     "Borrow before you need to. Money is easiest to get when you do not need it and scarcest when opportunity appears."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1980.html",
+    "q": "\"You may feel richer, but you won't eat richer.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1981 · Toads, kisses and princes",
+    "b": [
+     "Better 10% of a wonderful business at a fair price than all of it at double.",
+     "Acquirers believe their managerial kiss will turn the toad into a prince. Many kisses, few miracles: be suspicious of takeover premiums.",
+     "Measure a deal by what it does for owners, not by how much bigger it makes the company. A larger empire can mean poorer citizens.",
+     "Keep earnings in the business only if they earn more there than owners could earn elsewhere; otherwise pay them out.",
+     "Inflation acts like a corporate tapeworm, consuming capital whether or not the business is profitable.",
+     "Beware companies that issue new shares to fund dividends, robbing Peter to pay Paul."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1981.html"
+   },
+   {
+    "k": "lesson",
+    "t": "1982 · Gold priced as lead",
+    "b": [
+     "Be wary of a manager who changes the yardstick only after results turn bad.",
+     "Accounting numbers are where valuation starts, not where it ends.",
+     "Issue shares only when you receive as much intrinsic value as you give. Paying with undervalued stock is like using gold, priced as lead, to buy gold.",
+     "Ask whether you would sell the whole company on the terms you are accepting for part of it.",
+     "The thrill of the chase blinds managers to price. Pascal's point applies: people struggle to sit quietly in a room.",
+     "Analysts, like generals, prepare to fight the last war."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1982.html",
+    "q": "\"nothing fails like success.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1983 · The company is a conduit",
+    "b": [
+     "The company is a conduit; the shareholders are the owners. Managers should be their partners, with real money of their own invested alongside.",
+     "Judge progress per share, not by size. Bigger capital makes high returns harder.",
+     "Turn down attractive deals rather than strain the balance sheet.",
+     "Inflation punishes businesses that need heavy tangible assets and rewards those with durable franchises. See's Candies needed little new capital to grow with prices.",
+     "Heavy trading moves wealth from owners to brokers.",
+     "You attract the shareholders you talk to. An opera and a rock concert draw different crowds, though anyone can buy either ticket.",
+     "Give customers exceptional value and owners will be rewarded. Mrs. Blumkin's discount carpets made the point."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1983.html"
+   },
+   {
+    "k": "lesson",
+    "t": "1984 · The virtue of doing nothing",
+    "b": [
+     "Keep a dollar of earnings only if it creates at least a dollar of market value.",
+     "Watch what managers do with capital, not what they say. One who skips cheap buybacks while praising shareholder value has told you his priorities.",
+     "Concentrate when you know the businesses well. Billy Rose: with a harem of forty, you never get to know any of them.",
+     "Treat a bond like a business: a 1% long bond in 1946 was a terrible business that people bought anyway.",
+     "Integrity beats paperwork. Mrs. B's company was bought without an audit; her motto was to sell cheap and tell the truth.",
+     "Doing nothing is often the hardest and best discipline. Managers who fail conventionally keep their jobs; owners pay for it.",
+     "A strong core business can hide bad capital allocation elsewhere, like a good pro carrying weak amateurs in a best-ball score."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1984.html",
+    "q": "\"the corpse is supposed to file the death certificate.\""
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Which one of these lessons runs against a habit of yours, in investing, work or life? Pick it, and notice this week when that habit shows up."
+   }
+  ],
+  "category": "Letters 1977–84",
+  "label": "Buffett's Letters"
+ },
+ {
+  "id": "buffett-1985-1989",
+  "title": "1985–1989: people, prices and Mr. Market",
+  "author": "Warren Buffett",
+  "year": 1985,
+  "minutes": 4,
+  "span": "1985–1989",
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else from these years, remember this:",
+    "pts": [
+     {
+      "h": "Hire people you admire, then leave them alone",
+      "d": "nobody coaches Jack Nicklaus's swing."
+     },
+     {
+      "h": "Mr. Market serves you",
+      "d": "his daily price is an offer, not instructions."
+     },
+     {
+      "h": "Be fearful when others are greedy",
+      "d": "and greedy when others are fearful."
+     },
+     {
+      "h": "Step over one-foot hurdles",
+      "d": "avoid hard problems and never risk ruin."
+     }
+    ]
+   },
+   {
+    "k": "theme",
+    "t": "People, prices and Mr. Market",
+    "b": "People, prices and Mr. Market: how to choose managers, how to think about markets, and how to count your mistakes. Each card is one year's letter: the lasting lessons, with that year's results and deals left out."
+   },
+   {
+    "k": "lesson",
+    "t": "1985 · Change boats, don't patch leaks",
+    "b": [
+     "High returns get harder to sustain as capital grows. The few companies that keep them usually send cash back to owners.",
+     "Institutional ownership does not make prices rational. Graham's prospector shouted \"oil discovered in hell,\" watched the crowd rush down, then started to wonder if the rumor was true.",
+     "Fixed-price, long-dated stock options pay managers for retained earnings, not skill, like a trustee profiting from an account that compounds on its own.",
+     "A good manager in a leaky boat should spend energy changing boats, not patching leaks. Years of textile capital spending proved it.",
+     "In commodity industries, each firm's sensible investment cancels out the others', like a parade crowd all standing on tiptoe.",
+     "Count every mistake. No company should keep an imaginary \"except-for\" column for results it would rather ignore.",
+     "A gain realized this year was usually earned over several. It is a graduation, not the learning."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1985.html",
+    "q": "\"except for\" should be excised from the lexicon."
+   },
+   {
+    "k": "lesson",
+    "t": "1986 · Hire people bigger than you",
+    "b": [
+     "Find managers you admire, then stay out of their way. Nobody tells Jack Nicklaus how to swing.",
+     "Hire people bigger than you. Ogilvy warned that hiring smaller people builds a company of dwarfs.",
+     "Work only with people you like and respect. Doing otherwise is like marrying for money: a bad idea in general, and madness if you are already rich.",
+     "Investor returns cannot outrun the businesses behind them, less trading costs. Bull markets hide that arithmetic; they do not repeal it.",
+     "\"Cash flow\" that ignores the spending needed to stay competitive is a sales tool, not a measure.",
+     "Better to be approximately right than precisely wrong.",
+     "Businesses with real pricing power keep a tax cut; commodity businesses pass it to customers. Ask whether a top surgeon lowers fees when taxes fall."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1986.html",
+    "q": "\"be fearful when others are greedy and greedy when others are fearful.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1987 · Meet Mr. Market",
+    "b": [
+     "Book value and business value can be very different. Some companies with healthy book values were near bankruptcy; others sold for many times book.",
+     "Truly good businesses rarely need much debt.",
+     "Stability wins. The best long-term performers mostly do what they did a decade earlier; constant change multiplies chances to err.",
+     "Great results usually come from doing ordinary things exceptionally well.",
+     "Don't flex quality spending with each quarter's profits.",
+     "Mr. Market quotes a price every day; you can accept it or ignore it. If you can't value a business better than he can, don't play.",
+     "Most CEOs rise through other skills and are then handed capital allocation, like a talented musician being named head of the central bank.",
+     "Keep financial strength for the worst case. If you hunt rare elephants, carry a loaded gun."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1987.html",
+    "q": "\"Mr. Market is there to serve you, not to guide you.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1988 · Know the jeweler",
+    "b": [
+     "Past records mislead when conditions change. Don't judge a 42-year-old center fielder by his lifetime batting average.",
+     "Treat accounting as a starting point. Ask an accountant what two plus two is and the wrong one replies, \"What number did you have in mind?\"",
+     "Be suspicious of perfectly smooth earnings. More money has been stolen with a pen than with a gun.",
+     "Hold great businesses with great managers indefinitely. Selling winners and keeping losers is cutting flowers to water weeds.",
+     "A typist who can't type is let go; an underperforming CEO often stays. Boards should hold leaders to clear standards.",
+     "Markets are often efficient, not always. That gap is where disciplined investors earn their living.",
+     "When others are reckless, be careful."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1988.html",
+    "q": "\"If you don't know jewelry, know the jeweler.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1989 · Step over one-foot hurdles",
+    "b": [
+     "A business is worth the cash it will produce, discounted. The same formula values a buggy-whip maker and a cellular company.",
+     "High growth rates eventually hit the size of the world. Sagan's doubling bacteria run out of room.",
+     "Holding a winner defers taxes, and the deferral compounds. A dollar doubled twenty times and taxed once ends far ahead of one taxed at every sale.",
+     "Cigar-butt bargains give one free puff and nothing more. A wonderful business at a fair price beats a fair business at a wonderful price.",
+     "Step over one-foot hurdles; don't try to clear seven-footers.",
+     "The institutional imperative is real: organizations resist change, copy peers, expand for its own sake and rubber-stamp the boss's pet projects.",
+     "No good deal was ever made with a bad person.",
+     "Mistakes of omission are costly too: the clear opportunity within your competence that you passed up.",
+     "Never accept even a tiny chance of ruin for extra gain.",
+     "Financial engineering cannot turn lead into gold. A responsible banker, like a bartender, sometimes refuses the next drink."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1989.html",
+    "q": "\"Time is the friend of the wonderful business, the enemy of the mediocre.\""
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Which one of these lessons runs against a habit of yours, in investing, work or life? Pick it, and notice this week when that habit shows up."
+   }
+  ],
+  "category": "Letters 1985–89",
+  "label": "Buffett's Letters"
+ },
+ {
+  "id": "buffett-1990-1999",
+  "title": "1990–1999: moats, patience and honest accounting",
+  "author": "Warren Buffett",
+  "year": 1990,
+  "minutes": 5,
+  "span": "1990–1999",
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else from these years, remember this:",
+    "pts": [
+     {
+      "h": "Volatility is not risk",
+      "d": "risk is losing purchasing power for good."
+     },
+     {
+      "h": "Wait for your pitch",
+      "d": "like Ted Williams, swing only in your sweet spot."
+     },
+     {
+      "h": "Know your circle of competence",
+      "d": "its edges matter more than its size."
+     },
+     {
+      "h": "Honest numbers",
+      "d": "bad accounting drives out good, so insist on the real costs."
+     }
+    ]
+   },
+   {
+    "k": "theme",
+    "t": "Moats, patience and honest accounting",
+    "b": "Moats, patience and honest accounting, written through a decade that ended in a bubble. Each card is one year's letter: the lasting lessons, with that year's results and deals left out."
+   },
+   {
+    "k": "lesson",
+    "t": "1990 · Optimism is the buyer's enemy",
+    "b": [
+     "Your return depends on the price you pay, not only on how the business grows.",
+     "Debt that leaves no room for error makes any business fragile. A TV station whose interest bill exceeded its revenue is the extreme case.",
+     "Margin of safety, Graham's three words, is still the core of sound investing.",
+     "A lifelong buyer should cheer falling prices, as a lifelong eater cheers cheaper food.",
+     "Bankers who copied each other's lending mistakes show the cost of imitation. But contrarianism for its own sake is just as thoughtless: unpopularity alone is not a bargain.",
+     "Very low operating costs are a weapon. Retailers with the lowest costs keep taking share."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1990.html",
+    "q": "\"it's optimism that is the enemy of the rational buyer.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1991 · Watch the field, not the scoreboard",
+    "b": [
+     "To score runs, watch the field, not the scoreboard. Follow the earnings of what you own, not the price.",
+     "A true franchise, with no close substitute and pricing freedom, survives weak management. An ordinary business can be killed by it.",
+     "Earnings that grow without new capital deserve a far higher price than earnings that merely bounce around.",
+     "Pay managers on profit after a charge for the capital they use, so equity never feels free.",
+     "Mistakes of omission are invisible but real. Stopping a purchase because the price ticked up can be the costliest decision of a career.",
+     "Spreading money over many businesses you barely know adds risk, not safety. Keynes said the same."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1991.html",
+    "q": "\"the rear-view mirror is always clearer than the windshield.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1992 · Value and growth are one thing",
+    "b": [
+     "\"Value\" and \"growth\" are not opposites. Growth is just one input into value, and it can subtract as well as add.",
+     "Growth only helps when new capital earns high returns. Airlines grew for decades and investors were worse off for it.",
+     "Value is the discounted cash a business will produce. With stocks, you must estimate the coupons yourself.",
+     "Know what you don't know. Avoiding big mistakes matters more than brilliant calls.",
+     "If value is only a little above price, don't buy.",
+     "A cost doesn't vanish because it is hard to measure. Lincoln's riddle: calling a tail a leg doesn't give a dog five legs.",
+     "\"Long term\" is no excuse for endless short-term failure. As Alice was told, jam must sometimes come today."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1992.html",
+    "q": "\"practice doesn't make perfect; practice makes permanent.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1993 · Volatility is not risk",
+    "b": [
+     "In the short run the market is a voting machine; in the long run, a weighing machine.",
+     "Volatility is not risk. Risk is the chance of permanently losing purchasing power. A stock does not become riskier because its price fell.",
+     "No CEO sells his best subsidiary just because \"you can't go broke taking a profit.\" Investors shouldn't either.",
+     "Durable brands and distribution are moats. Stay away from industries changing too fast to judge.",
+     "Diversification is protection against ignorance. If you know businesses, concentration can lower risk; if you don't, buy an index fund regularly.",
+     "Set targets before acting. Painting the bullseye around the arrow is not performance.",
+     "Corporate money belongs to the owners, including what is given to charity."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1993.html"
+   },
+   {
+    "k": "lesson",
+    "t": "1994 · Wait for your pitch",
+    "b": [
+     "Keep a simple formula: good economics, honest and able managers, sensible price.",
+     "Wait for a pitch in your sweet spot, as Ted Williams did. Swinging at everything ruins the average.",
+     "Ignore political and economic forecasts. Fear tends to create the best prices.",
+     "Judge an investment by the cash it will return, not what it cost. A college education's cost says nothing about its value.",
+     "Most large acquisitions destroy value for the buyer. Some CEOs buy because all the other kids have one.",
+     "Pay should punish failure as well as reward success.",
+     "Skate to where the puck is going, as Gretzky said.",
+     "Don't try to win back a loss the way you lost it. Judge the position afresh."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1994.html",
+    "q": "\"Fear is the foe of the faddist, but the friend of the fundamentalist.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1995 · Sellers know more than buyers",
+    "b": [
+     "Sellers know more than buyers and pick their moment. A horse is sold when it is walking fine, not when it is lame.",
+     "No fixed strategic plan means no pressure to overpay to fulfil it. Compare every deal with simply buying shares of a great business.",
+     "Diversifying acquisitions often turn a great business into a mediocre group.",
+     "Never sell a stake in a truly exceptional business. Selling GEICO early was a lesson.",
+     "A lumpy 15% beats a smooth 12%.",
+     "Align who bears the risk with who supplies the capital.",
+     "Ask for bad news first; good news takes care of itself."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1995.html",
+    "q": "\"In retailing, to coast is to fail.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1996 · Ten years, or not ten minutes",
+    "b": [
+     "Small annual fees compound into big losses over time.",
+     "Don't sell good businesses on scary news. Asked when to sell Coke, Robert Woodruff said he didn't know; he had never sold any.",
+     "Precise risk models breed false confidence. Portfolio insurance helped cause the 1987 crash.",
+     "Munger's rule: find out where you would die, and never go there.",
+     "What matters is knowing the edge of your circle of competence, not how big it is.",
+     "Great companies stumble when leaders wander from the core into weak acquisitions.",
+     "A senior security's protections don't help if you misread the industry's economics."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1996.html",
+    "q": "Not willing to hold for ten years? Then \"don't even think about owning it for ten minutes.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1997 · The duck in the rainstorm",
+    "b": [
+     "A rising tide isn't skill. A duck in a rainstorm shouldn't credit its paddling for rising.",
+     "Large capital shrinks the impact of every good idea.",
+     "A net buyer of stocks should want lower prices, as a hamburger eater wants cheaper beef.",
+     "Underpriced catastrophe risk looks profitable for years until the one bad roll.",
+     "Be wary of experts with no money at stake; they rationalize whatever the sponsor wants.",
+     "Paying with your own excellent business is like trading a .380 hitter for a .350 hitter.",
+     "Admit luck as well as error."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1997.html",
+    "q": "\"For anyone deploying capital, nothing recedes like success.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1998 · Bad accounting drives out good",
+    "b": [
+     "Tell managers to run their business as if they owned all of it, it was their family's only asset, and they couldn't sell it for a century.",
+     "Owners with long horizons let managers build long-term value.",
+     "Restructuring charges, reserve cookie jars and unexpensed options all distort earnings. Legal is not the same as right.",
+     "Bad practices spread once everyone says \"everybody does it.\"",
+     "Activity is not achievement. Frantic trading usually hurts.",
+     "Spend on growth when each dollar creates more than a dollar of value, even if this year's earnings look worse.",
+     "Treat every shareholder equally with information."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1998htm.html",
+    "q": "\"bad accounting drives out good.\""
+   },
+   {
+    "k": "lesson",
+    "t": "1999 · Autonomy for owner-minded managers",
+    "b": [
+     "Persistent relative underperformance becomes absolute underperformance.",
+     "Give owner-like managers real autonomy. Bill Child kept his stores closed on Sundays and bore the risk of a new store himself.",
+     "The best acquisitions come from trusted relationships, not auctions.",
+     "Buy back shares only below intrinsic value. Buybacks to prop up a price hurt continuing owners.",
+     "Avoid industries whose long-term economics you can't predict, however popular.",
+     "Market returns can't outgrow the economy for long. Manic optimism is a warning, not a forecast."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/1999htm.html"
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Which one of these lessons runs against a habit of yours, in investing, work or life? Pick it, and notice this week when that habit shows up."
+   }
+  ],
+  "category": "Letters 1990–99",
+  "label": "Buffett's Letters"
+ },
+ {
+  "id": "buffett-2000-2009",
+  "title": "2000–2009: bubbles, risk and governance",
+  "author": "Warren Buffett",
+  "year": 2000,
+  "minutes": 5,
+  "span": "2000–2009",
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else from these years, remember this:",
+    "pts": [
+     {
+      "h": "Value is cash, discounted",
+      "d": "Aesop's bird in the hand is the whole formula."
+     },
+     {
+      "h": "Survive first",
+      "d": "any string of gains multiplied by zero is zero."
+     },
+     {
+      "h": "Character before price",
+      "d": "no good deal comes from a bad person."
+     },
+     {
+      "h": "When it rains gold, bring a bucket",
+      "d": "panics are when cash and courage pay."
+     }
+    ]
+   },
+   {
+    "k": "theme",
+    "t": "Bubbles, risk and governance",
+    "b": "Bubbles, risk and governance: what the dot-com crash, Enron-era accounting and 2008 taught. Each card is one year's letter: the lasting lessons, with that year's results and deals left out."
+   },
+   {
+    "k": "lesson",
+    "t": "2000 · Cinderella and the clocks",
+    "b": [
+     "Every asset is worth the cash it will produce, discounted. Aesop's bird in the hand is the whole of valuation, once you know how many birds are in the bush and when.",
+     "Growth is one input to value, never the goal. Growth that needs more cash than it later returns destroys value.",
+     "Speculation means betting on the next buyer. Bubble investors are like Cinderella at the ball, dancing in a room where the clocks have no hands.",
+     "Distrust executives who promise 15% annual growth for decades; such promises push them toward accounting games.",
+     "Use ranges, not false precision.",
+     "Do post-mortems on acquisitions. Boards almost never look back at the deals they approved.",
+     "Plain language beats jargon. A CEO who can't explain results in his own words is hiding something or doesn't understand.",
+     "Promising sellers that their business keeps its identity and people is a real competitive advantage."
+    ],
+    "src": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+    "q": "\"speculation is most dangerous when it looks easiest.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2001 · Build the ark",
+    "b": [
+     "Never deal with people of poor character, at any price.",
+     "Write only business you can evaluate; growth that sacrifices pricing discipline ends badly.",
+     "No single event should threaten your survival. Look for hidden links between risks that seem unrelated.",
+     "A calm recent history can hide growing risk.",
+     "Underestimated liabilities are management errors, not bad luck.",
+     "Aim to avoid stupid decisions rather than chase brilliant ones.",
+     "Protection is only as good as the weakest party in the chain. When the tide goes out, you see who was swimming naked."
+    ],
+    "src": "https://www.berkshirehathaway.com/2001ar/2001letter.html",
+    "q": "\"Predicting rain doesn't count; building arks does.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2002 · Never just one cockroach",
+    "b": [
+     "Cheap protection from a weak counterparty is no bargain; pick the strongest partner.",
+     "Derivatives can be marked to model, and models can become myth. Chains of counterparties let one failure spread.",
+     "Associate with winners. A batboy who worked for championship teams became a fixture of championships.",
+     "Independence alone does not make a good director. Directors need business sense, owner focus, and their own money at stake.",
+     "Depreciation is a real cost. EBITDA treats it as if a business could prepay ten years of wages and call it non-cash.",
+     "Managers who always \"make the numbers\" may eventually make them up. Fuzzy footnotes are a warning.",
+     "Compensation committees should sometimes say \"less\" to the CEO's \"more.\""
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2002pdf.pdf",
+    "q": "\"There is seldom just one cockroach in the kitchen.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2003 · Every tub on its own bottom",
+    "b": [
+     "If you can't beat a cheap index fund over time, you add nothing.",
+     "Growth rates depend on chosen start and end years. A near-zero base year makes anything look spectacular.",
+     "Exit weak businesses promptly. Hesitating to close a derivatives unit cost far more than closing it.",
+     "Directors with big personal stakes and no insurance cushion behave more independently than those paid in fees.",
+     "In pay negotiations, only one side cares: the CEO treats the grant as monumental, the committee as play money.",
+     "Every tub on its own bottom: each unit should stand on its own economics.",
+     "Idle cash is painful; a foolish deal is worse."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2003ltr.pdf"
+   },
+   {
+    "k": "lesson",
+    "t": "2004 · Talking is not walking",
+    "b": [
+     "Fees and excitement are the investor's enemies. A low-cost index fund, left alone, would have beaten most active investors.",
+     "Every condition that must go right multiplies the odds of failure. Ten independent 90% factors give barely a one-in-three chance.",
+     "Run the business as if it were the only asset your family would own for a hundred years.",
+     "Give up volume rather than underprice. Customers come back.",
+     "Hiring is a multimillion-dollar decision over a career; treat each one that way, as Tom Murphy did.",
+     "Treat stocks as fractional ownership of businesses, not charts.",
+     "When you see a bubble, act on it. Talking without walking costs money."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2004ltr.pdf",
+    "q": "\"I talked when I should have walked.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2005 · Multiplied by zero",
+    "b": [
+     "The less predictable a business, the less reliable any estimate of its value.",
+     "Paying with stock means selling part of everything you already own.",
+     "Act on problems at once; delay makes them costlier.",
+     "Fixed-price options let a do-nothing CEO, \"Fred Futile,\" get rich by hoarding earnings.",
+     "Pay should follow performance, not peer comparisons. Hank Greenberg's advice for an agent's .246 hitter: ask for a uniform, not a bonus.",
+     "A family that hires more and more helpers to manage its wealth only shrinks its share. Owners as a group earn what the businesses earn, minus friction.",
+     "Boards must plan for succession, including a leader whose abilities fade without his noticing."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2005ltr.pdf",
+    "q": "\"a long string of impressive numbers multiplied by a single zero always equals zero.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2006 · Get into a good business",
+    "b": [
+     "To be known as a good businessman, get into a good business. Industry economics beat management talent.",
+     "Size breeds slowness and complacency. Of the ten largest non-oil companies of 1965, one remained on the list in 2006.",
+     "Pay people for what they control. A hitter is paid for his average, not the team's wins.",
+     "2-and-20 fees turn a 10% gross return into 6.4% for the investor.",
+     "A good price doesn't guarantee a profit this year; a bad price guarantees a loss eventually.",
+     "Judge people by character. A future manager who arrived late because he was hunting for a meter with time on it showed the thrift Buffett wanted.",
+     "Choose directors who are owner-minded, business-savvy, interested and truly independent.",
+     "Stop doubling down on a shrinking business."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2006ltr.pdf"
+   },
+   {
+    "k": "lesson",
+    "t": "2007 · Moats outlive managers",
+    "b": [
+     "A real moat outlives any one manager. A great business doesn't depend on a star surgeon.",
+     "The best businesses grow without needing capital. The worst grow fast and eat capital, like airlines.",
+     "Check the math behind rosy return assumptions, whether in pensions or adviser promises.",
+     "\"Prices always rise\" is a belief, not a fact. Lenders who ignored borrowers' incomes learned that.",
+     "Managers who love exactly the job they have focus on the long term; those angling for promotion don't.",
+     "Plan succession with named internal candidates and backups."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+    "q": "\"You only learn who has been swimming naked when the tide goes out\""
+   },
+   {
+    "k": "lesson",
+    "t": "2008 · Beware geeks bearing formulas",
+    "b": [
+     "Whether socks or stocks, buy more when they're marked down.",
+     "Applause dulls judgment; the best moves often get yawns.",
+     "Models built on calm periods fail in storms.",
+     "Never depend on the kindness of strangers for cash.",
+     "Long loss-free streaks in insurance-like bets can vanish in one event.",
+     "Lend only to people who can afford the payments, with real down payments."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+    "q": "\"Beware of geeks bearing formulas.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2009 · When it rains gold",
+    "b": [
+     "Choose your yardstick in advance.",
+     "A growing industry doesn't guarantee profits. Autos, aircraft and TV sets left most entrants bleeding.",
+     "The CEO should own risk control personally, not hand it to a committee.",
+     "Leaders who wreck institutions should bear real consequences.",
+     "Never ask a barber whether you need a haircut. Hire an advocate paid only if a deal does not happen.",
+     "Doing dumb deals to look busy destroys value.",
+     "Invert, always invert: work out what to avoid first."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2009ltr.pdf",
+    "q": "\"When it's raining gold, reach for a bucket, not a thimble.\""
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Which one of these lessons runs against a habit of yours, in investing, work or life? Pick it, and notice this week when that habit shows up."
+   }
+  ],
+  "category": "Letters 2000–09",
+  "label": "Buffett's Letters"
+ },
+ {
+  "id": "buffett-2010-2019",
+  "title": "2010–2019: capital allocation, fees and staying power",
+  "author": "Warren Buffett",
+  "year": 2010,
+  "minutes": 4,
+  "span": "2010–2019",
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else from these years, remember this:",
+    "pts": [
+     {
+      "h": "Price decides everything",
+      "d": "what is smart at one price is dumb at another."
+     },
+     {
+      "h": "Fees compound against you",
+      "d": "the ten-year bet proved the cheap index wins."
+     },
+     {
+      "h": "Never borrow to own stocks",
+      "d": "even Berkshire has fallen more than 50%."
+     },
+     {
+      "h": "Culture copies itself",
+      "d": "thrift and trust spread, and so do bureaucracy and waste."
+     }
+    ]
+   },
+   {
+    "k": "theme",
+    "t": "Capital allocation, fees and staying power",
+    "b": "Capital allocation, fees and staying power, from a company now too large for small ideas. Each card is one year's letter: the lasting lessons, with that year's results and deals left out."
+   },
+   {
+    "k": "lesson",
+    "t": "2010 · Culture copies itself",
+    "b": [
+     "Set goals before you shoot, or you will draw the bullseye around wherever the arrow lands.",
+     "The same retained dollar is worth very different amounts in different hands. Sears and Montgomery Ward had the capital; Sam Walton had the skill.",
+     "Culture is self-propagating: bureaucracy breeds bureaucracy, extravagance breeds extravagance. Treat others' money as your own.",
+     "\"Everybody else is doing it\" is never a reason to write bad business.",
+     "Keep reserves like a cautious grandfather. Any series of gains multiplied by one zero is zero.",
+     "Protect reputation above everything, and report bad news early. A hidden problem only grows."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2010ltr.pdf"
+   },
+   {
+    "k": "lesson",
+    "t": "2011 · Smart at one price, dumb at another",
+    "b": [
+     "Repurchase only well below conservatively estimated value and with ample cash left over.",
+     "A lifelong buyer cheering a rising market is like a commuter cheering higher gas prices because he just filled up.",
+     "Insurers who keep writing what competitors write resemble the driver warned that one car is going the wrong way, who replies that it's hundreds.",
+     "\"Safe\" cash can quietly lose purchasing power; risk is the chance of losing real buying power.",
+     "Bandwagons create temporary truth: rising prices recruit believers until the bubble pops.",
+     "Productive assets beat sterile ones. A giant cube of gold produces nothing; farmland and businesses keep producing."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2011ltr.pdf",
+    "q": "\"what is smart at one price is dumb at another.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2012 · Dollar bills for 80 cents",
+    "b": [
+     "Uncertainty is permanent. Buffett's first stock purchase, in 1942, came amid grim war news.",
+     "Allocate in order: reinvest in the business, then sensible acquisitions, then buybacks only below value.",
+     "Keep policies consistent. A restaurant can't switch between hamburgers and Chinese food and keep its customers.",
+     "Accept lower returns in most years to survive the rare terrible one.",
+     "Don't decide the answer first and reason backward. That habit kept him pouring money into textiles.",
+     "Close a business that has no realistic path to profit."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2012ltr.pdf",
+    "q": "\"It's hard to go wrong when you're buying dollar bills for 80¢.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2013 · A diamond, not a rhinestone",
+    "b": [
+     "If you aren't an expert, choose a simple, safe course and stick to it.",
+     "Judge an asset by what it will produce, as with a farm valued on its likely yield. Buying because you expect the price to rise is speculation.",
+     "A stock quote is a moody neighbor shouting prices over the fence; you needn't listen.",
+     "Most people should buy a low-cost index fund steadily and not sell on bad news.",
+     "Better a large share of a diamond than all of a rhinestone.",
+     "Mrs. B's honesty and work ethic were the whole strategy."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2013ltr.pdf"
+   },
+   {
+    "k": "lesson",
+    "t": "2014 · Arithmetic ignores fashion",
+    "b": [
+     "Volatility is not risk. Investors who fled to \"safe\" bills after 2008 took on the real risk: too little to retire on.",
+     "Wonderful business at a fair price, not a fair business at a wonderful price. Buffett nearly passed on See's at three times tangible assets.",
+     "Never pay for a mediocre business with shares of a great one; Dexter Shoe cost billions.",
+     "Review acquisitions later against the original projections.",
+     "Companies that keep issuing stock are usually promoters. The 1960s conglomerates moved wealth from the gullible to the promoters.",
+     "Capital gets trapped in declining businesses by pride and loyalty; a flexible allocator has an edge.",
+     "Staying power needs durable earnings, big liquid assets and no large near-term cash needs.",
+     "Arrogance, bureaucracy and complacency topple dominant companies.",
+     "Arithmetic doesn't change with fashion."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+    "q": "\"Market forecasters will fill your ear but will never fill your wallet.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2015 · Go only where welcome",
+    "b": [
+     "Accounting writes down losers but never writes up winners, so book value lags real worth.",
+     "Many companies get the analysis right and still fail the discipline: walking away when competitors underprice.",
+     "Do only deals the other side wants.",
+     "Those who originate risk should keep some of it.",
+     "Productivity gains displace workers but make everyone richer; the answer is a safety net, not blocking efficiency.",
+     "Small annual odds compound. A one-in-thirty yearly chance becomes near-certain over a century."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2015ltr.pdf",
+    "q": "\"At Berkshire, we go only where we are welcome.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2016 · The lower-cost side wins",
+    "b": [
+     "Buy out a partner below value and the remaining partners gain; pay above and they lose.",
+     "Fear in a panic is your friend when it is others'; your own fear is your enemy.",
+     "Active investors as a group earn the market return minus costs. The lower-cost side wins. The ten-year bet proved it.",
+     "Expensive advice sells because of how it's pitched, not because it works.",
+     "Success attracts money, and big money kills success, yet fees reward gathering more.",
+     "\"Adjusted\" earnings that drop stock pay or yearly \"one-time\" restructuring costs are fiction."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2016ltr.pdf"
+   },
+   {
+    "k": "lesson",
+    "t": "2017 · Fees never falter",
+    "b": [
+     "Never own stocks on borrowed money. Even Berkshire's shares have fallen 37% to 59% four times.",
+     "Judge an acquisition as if it were bought without debt; leverage and \"synergies\" can make anything look good.",
+     "Few, big, simple decisions beat tens of thousands of trades.",
+     "Long bonds at tiny yields can be riskier than stocks over long horizons.",
+     "Be willing to look unimaginative. Tune out panic and euphoria alike."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2017ltr.pdf",
+    "q": "\"Performance comes, performance goes. Fees never falter.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2018 · Debt is Russian roulette",
+    "b": [
+     "Debt is Russian roulette: fine most of the time, ruinous once.",
+     "Keep enough cash that no outside shock can force your hand.",
+     "Small earnings fudges to please Wall Street grow into fraud.",
+     "A 1% annual fee can cut a lifetime gain in half.",
+     "Over decades, investing in American business beat hoarding gold out of fear.",
+     "Great businesses are rare. Selling one you're lucky enough to own makes no sense."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+    "q": "\"Truly good businesses are exceptionally hard to find.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2019 · Let capital flow to winners",
+    "b": [
+     "Retained earnings compound. Carnegie, Rockefeller and Ford got rich by reinvesting almost everything.",
+     "Acquisitions, like marriages, often bring surprises after the wedding, and usually unpleasant ones for the buyer.",
+     "Let capital flow to the winners. Weak businesses should shrink; strong ones should get the money.",
+     "Directors paid large fees, or advised by CEO-friendly consultants, are not independent. Ones who buy shares with their own money are.",
+     "Specialize: know your limits, and lean on people with other strengths."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2019ltr.pdf"
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Which one of these lessons runs against a habit of yours, in investing, work or life? Pick it, and notice this week when that habit shows up."
+   }
+  ],
+  "category": "Letters 2010–19",
+  "label": "Buffett's Letters"
+ },
+ {
+  "id": "buffett-2020-2024",
+  "title": "2020–2024: character, compounding and the long view",
+  "author": "Warren Buffett",
+  "year": 2020,
+  "minutes": 3,
+  "span": "2020–2024",
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else from these years, remember this:",
+    "pts": [
+     {
+      "h": "Pick businesses, not stocks",
+      "d": "a few long-held winners do the heavy lifting."
+     },
+     {
+      "h": "Character is the asset",
+      "d": "tolerate business mistakes, never misconduct."
+     },
+     {
+      "h": "Fix mistakes fast",
+      "d": "thumb-sucking is the costly part."
+     },
+     {
+      "h": "Find a great partner",
+      "d": "Munger turned Buffett from cigar butts to wonderful businesses."
+     }
+    ]
+   },
+   {
+    "k": "theme",
+    "t": "Character, compounding and the long view",
+    "b": "Character, compounding and the long view, including Buffett's tribute to Charlie Munger. Each card is one year's letter: the lasting lessons, with that year's results and deals left out."
+   },
+   {
+    "k": "lesson",
+    "t": "2020 · No extra credit for difficulty",
+    "b": [
+     "Much of value builds where nobody records it: retained earnings at businesses you partly own.",
+     "Misjudging future earnings can make even a fine business a bad purchase.",
+     "A minority stake in a great business is often more profitable, more pleasant and less work than control of a weak one.",
+     "Business gives no extra credit for difficulty. Choose the easy wins.",
+     "Reaching for yield with weak borrowers to escape low rates invites ruin, as the savings and loan collapse showed.",
+     "Many executives buy back stock when it is expensive. Buy when it is cheap."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2020ltr.pdf",
+    "q": "\"investors must never forget that their expenses are Wall Street's income.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2021 · Pick businesses, not stocks",
+    "b": [
+     "Be a business-picker, not a stock-picker.",
+     "Wonderful businesses at wonderful prices are rare; act decisively when you find one.",
+     "Hire for character and ability, not credentials. Ajit Jain had no insurance experience and became its best practitioner.",
+     "Measure earnings after interest, taxes, depreciation and every form of pay, not \"adjusted\" versions.",
+     "Sellers want a good home for their company, not only a good price: one meeting, one lunch, one deal.",
+     "Explaining ideas, even to an orangutan, sharpens your own thinking."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+    "q": "\"Never bet against America.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2022 · Weeds wither, flowers bloom",
+    "b": [
+     "What people do with money reveals who they are. Lifelong savers often give it away widely.",
+     "Tolerate business mistakes; have zero tolerance for personal misconduct.",
+     "Be honest about your own record. Buffett called his capital allocation mediocre and credited some wins to luck.",
+     "A few long-held winners do the heavy lifting. Coca-Cola and American Express held for decades show it.",
+     "Markets swing to foolish highs and lows; efficient markets exist mostly in textbooks.",
+     "Munger's advice: find a smart, high-grade partner, preferably a little older, and listen. Read about people you admire and people you detest, and change your mind when facts change.",
+     "You don't need to own many things to get rich."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+    "q": "\"The weeds wither away in significance as the flowers bloom.\""
+   },
+   {
+    "k": "lesson",
+    "t": "2023 · Munger, the architect",
+    "b": [
+     "Munger, the architect, moved Buffett from cigar butts to wonderful businesses at fair prices. Credit the people who shape your thinking.",
+     "A good partner corrects you without rubbing it in.",
+     "Sincerity is easy to fake, and you cannot manage a dishonest person into behaving.",
+     "Anyone claiming to predict prices, currencies or winners is deluded or selling something.",
+     "A fortress balance sheet lets you buy when others are forced to sell.",
+     "Businesses that must keep reinvesting just to stand still deliver less than their profits suggest."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+   },
+   {
+    "k": "lesson",
+    "t": "2024 · Mistakes fade, winners blossom",
+    "b": [
+     "The worst mistake is delaying the fix. Munger called it thumb-sucking.",
+     "Judge managers on ability and integrity. Betrayal costs more than money.",
+     "Don't judge people by their schooling; talent often matters more than credentials.",
+     "A culture that forbids admitting mistakes teaches people to fool themselves.",
+     "One great decision can outweigh many errors, given enough time.",
+     "Never underprice risk just to stay in a market. Stay alert without freezing up.",
+     "Cash is not automatically safe. Currency erodes; good businesses usually protect wealth better.",
+     "Distant liabilities can make a business look profitable for years."
+    ],
+    "src": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+    "q": "\"Mistakes fade away; winners can forever blossom.\""
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Which one of these lessons runs against a habit of yours, in investing, work or life? Pick it, and notice this week when that habit shows up."
+   }
+  ],
+  "category": "Letters 2020–24",
+  "label": "Buffett's Letters"
+ },
+ {
+  "id": "buffett-stories",
+  "title": "The best stories from the letters",
+  "author": "Warren Buffett",
+  "year": 1977,
+  "span": "1977–2024",
+  "minutes": 9,
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "Buffett teaches through stories. In this deck:",
+    "pts": [
+     {
+      "h": "People and character",
+      "d": "Mrs. B, the parking meter, the batboy and more."
+     },
+     {
+      "h": "Markets and money",
+      "d": "the oil prospector, the Gotrocks family, the ten-year bet."
+     },
+     {
+      "h": "Mistakes he owned",
+      "d": "the textile mill, Dexter Shoe, Tesco and Salomon."
+     }
+    ]
+   },
+   {
+    "k": "story",
+    "t": "Mrs. B and the judge",
+    "b": "Rose Blumkin started Nebraska Furniture Mart with $500 after arriving as an immigrant who never went to school. Rival retailers once took her to court for selling too cheaply. She showed the judge she still made a profit at her prices, won, and then sold him carpet. Berkshire later bought her business on a handshake, with no audit and no inventory count. Lesson: give customers outstanding value and tell the truth, and everything else follows.",
+    "src": "https://www.berkshirehathaway.com/letters/1983.html",
+    "sub": "People and character · 1983, 1984"
+   },
+   {
+    "k": "story",
+    "t": "Gene Abegg's honesty",
+    "b": "When Abegg sold his Illinois bank to Berkshire, he pointed out its weak spots before anyone asked. Years later he was still volunteering bad news nobody would have found. Lesson: a seller who discloses the negatives is the person you want running the business afterwards.",
+    "src": "https://www.berkshirehathaway.com/letters/1980.html",
+    "sub": "People and character · 1980"
+   },
+   {
+    "k": "story",
+    "t": "Harry Bottle",
+    "b": "Early on, Buffett owned a troubled company he couldn't fix. Munger recommended a manager named Harry Bottle, who sorted it out in about a year simply by doing the basics. Lesson: the right person beats a clever plan.",
+    "src": "https://www.berkshirehathaway.com/letters/1987.html",
+    "sub": "People and character · 1987"
+   },
+   {
+    "k": "story",
+    "t": "The parking meter",
+    "b": "Jack Ringwalt, selling National Indemnity to Berkshire, turned up late to sign the deal. He had been driving around looking for a parking meter that still had time left on it. Buffett knew then he was buying the right man's company. Lesson: small habits reveal how someone will treat your money.",
+    "src": "https://www.berkshirehathaway.com/letters/2006ltr.pdf",
+    "sub": "People and character · 2006"
+   },
+   {
+    "k": "story",
+    "t": "Closed on Sundays",
+    "b": "Bill Child kept his R.C. Willey stores closed on Sundays for religious reasons. When Buffett doubted a new Sunday-closed store could work in Boise, Child built it with his own money, offering to sell it to Berkshire at cost if it succeeded, and to keep the loss himself if not. It succeeded. Lesson: managers who take the risk on themselves behave like owners.",
+    "src": "https://www.berkshirehathaway.com/letters/1999htm.html",
+    "sub": "People and character · 1999"
+   },
+   {
+    "k": "story",
+    "t": "Ajit Jain on a Saturday",
+    "b": "Jain walked into Berkshire's office on a Saturday in 1986 with no insurance experience. He went on to build one of the most valuable insurance operations in the world. Lesson: hire for brains, energy and integrity, not a resume.",
+    "src": "https://www.berkshirehathaway.com/letters/1985.html",
+    "sub": "People and character · 1985, 2021"
+   },
+   {
+    "k": "story",
+    "t": "The batboy",
+    "b": "Eddie Bennett became batboy for the Chicago White Sox, who won the pennant. He moved to Brooklyn, which won next, then to the Yankees, who started winning titles. Buffett's joke: the secret is to carry the bats for great hitters. Lesson: associate with winners and get out of their way.",
+    "src": "https://www.berkshirehathaway.com/letters/2002pdf.pdf",
+    "sub": "People and character · 2002"
+   },
+   {
+    "k": "story",
+    "t": "Ask for a uniform",
+    "b": "Steve Greenberg, a sports agent, was negotiating for an outfielder and asked his father, the baseball great Hank Greenberg, how big a signing bonus to demand. Hank asked what the player had hit last season. When Steve said .246, Hank told him to ask for a uniform. Lesson: pay should follow your own results, not what others in the business earn.",
+    "src": "https://www.berkshirehathaway.com/letters/2005ltr.pdf",
+    "sub": "People and character · 2005"
+   },
+   {
+    "k": "story",
+    "t": "One meeting, one lunch, one deal",
+    "b": "Paul Andrews, owner of TTI, worried that selling to a private-equity buyer would wreck the company he built. He chose Berkshire because it would leave TTI alone; the deal closed after one meeting and one lunch. Lesson: for many sellers, a good home matters as much as the price.",
+    "src": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+    "sub": "People and character · 2021"
+   },
+   {
+    "k": "story",
+    "t": "Oil discovered in hell",
+    "b": "In Ben Graham's tale, an oil prospector reaches heaven and finds the oilmen's section full. He shouts that oil has been found in hell; everyone rushes off. Then he decides to follow them, in case the rumor is true. Lesson: crowds, including professional ones, chase rumors they started themselves.",
+    "src": "https://www.berkshirehathaway.com/letters/1985.html",
+    "sub": "Markets and money · 1985"
+   },
+   {
+    "k": "story",
+    "t": "The Gotrocks family",
+    "b": "Imagine one family owns every American business. It gets richer each year from their profits. Then \"helpers\" persuade family members to trade with each other, then to hire managers, then consultants, then hedge funds. The family's total earnings never change, but its share keeps shrinking. Lesson: investors as a group can only earn what businesses earn, minus what they pay the helpers.",
+    "src": "https://www.berkshirehathaway.com/letters/2005ltr.pdf",
+    "sub": "Markets and money · 2005"
+   },
+   {
+    "k": "story",
+    "t": "The ten-year bet",
+    "b": "Buffett bet that a plain S&P 500 index fund would beat a hand-picked set of hedge funds over ten years. The index fund gained about $854,000 per million invested; the funds gained about $220,000. Lesson: fees are certain, outperformance is not.",
+    "src": "https://www.berkshirehathaway.com/letters/2016ltr.pdf",
+    "sub": "Markets and money · 2016, 2017"
+   },
+   {
+    "k": "story",
+    "t": "Cinderella's ball",
+    "b": "Bubble investors know midnight is coming and plan to leave a minute before. But they are dancing in a room where the clocks have no hands. Lesson: you cannot time your exit from a speculation.",
+    "src": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+    "sub": "Markets and money · 2000"
+   },
+   {
+    "k": "story",
+    "t": "The first stock",
+    "b": "Buffett bought his first shares at age 11 in 1942, just after Pearl Harbor, when the war news was terrible. Lesson: the outlook is always uncertain; waiting for clarity means never starting.",
+    "src": "https://www.berkshirehathaway.com/letters/2012ltr.pdf",
+    "sub": "Markets and money · 2012"
+   },
+   {
+    "k": "story",
+    "t": "Albert and Mabel",
+    "b": "Mabel phones her husband: the radio says a car is going the wrong way on the interstate, be careful. Albert replies that it isn't one car, it's hundreds. Buffett uses it for insurers who copy competitors' bad pricing. Lesson: being surrounded by people doing the same thing doesn't make it right.",
+    "src": "https://www.berkshirehathaway.com/letters/2011ltr.pdf",
+    "sub": "Markets and money · 2011"
+   },
+   {
+    "k": "story",
+    "t": "When to sell Coke",
+    "b": "Asked when he would sell Coca-Cola stock, its long-time leader Robert Woodruff said he didn't know: he had never sold any. Lesson: the right holding period for a great business is a very long one.",
+    "src": "https://www.berkshirehathaway.com/letters/1996.html",
+    "sub": "Markets and money · 1996"
+   },
+   {
+    "k": "story",
+    "t": "The rented suit",
+    "b": "A man abroad asks his sister to arrange their father's funeral and send him the bill. He pays it. Then more bills keep arriving every month. When he complains, she explains: they buried Dad in a rented suit. Lesson: some costs, like insurance claims, keep arriving long after you think the bill is paid.",
+    "src": "https://www.berkshirehathaway.com/letters/1984.html",
+    "sub": "Mistakes he owned · 1984, 2001"
+   },
+   {
+    "k": "story",
+    "t": "The textile mill",
+    "b": "Buffett bought Berkshire Hathaway itself as a cheap textile company and kept pouring money into it for twenty years, out of loyalty to its workers, before closing it. Lesson: a good manager in a leaky boat should change boats rather than keep patching.",
+    "src": "https://www.berkshirehathaway.com/letters/1985.html",
+    "sub": "Mistakes he owned · 1985"
+   },
+   {
+    "k": "story",
+    "t": "Dexter Shoe",
+    "b": "Buffett paid for a shoe company with Berkshire shares. The shoe business soon became worthless, while the shares he gave away grew to be worth billions. Lesson: paying with a great business's stock makes a bad deal far worse.",
+    "src": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+    "sub": "Mistakes he owned · 2007, 2014"
+   },
+   {
+    "k": "story",
+    "t": "Thumb-sucking over Tesco",
+    "b": "Buffett saw problems at Tesco but sold slowly, losing $444 million after tax. Lesson: when you see a problem, act; delay is the expensive part.",
+    "src": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+    "sub": "Mistakes he owned · 2014"
+   },
+   {
+    "k": "story",
+    "t": "Talked instead of walked",
+    "b": "During the late-1990s bubble, Buffett said stocks were overpriced but didn't sell enough of Berkshire's holdings. Lesson: an opinion you don't act on is worth nothing.",
+    "src": "https://www.berkshirehathaway.com/letters/2004ltr.pdf",
+    "sub": "Mistakes he owned · 2004"
+   },
+   {
+    "k": "story",
+    "t": "Salomon",
+    "b": "At Salomon, a problem that could have been dealt with became a near-collapse because it was hidden too long. Buffett's rule since: report bad news to him immediately. Lesson: Berkshire can afford to lose money, but not reputation.",
+    "src": "https://www.berkshirehathaway.com/letters/2010ltr.pdf",
+    "sub": "Mistakes he owned · 2010"
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Which of these people would you most want as a partner, and what is one habit of theirs you could borrow?"
+   }
+  ],
+  "category": "The stories",
+  "label": "Buffett's Letters"
+ },
+ {
+  "id": "buffett-threads",
+  "title": "Threads across all 48 letters",
+  "author": "Warren Buffett",
+  "year": 2024,
+  "span": "1977–2024",
+  "minutes": 3,
+  "added": "2026-12-11",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "Forty-eight letters, ten ideas. They group into three:",
+    "pts": [
+     {
+      "h": "Quality, price and value",
+      "d": "great businesses at fair prices, bought below value."
+     },
+     {
+      "h": "Survival and honesty",
+      "d": "no ruin, no fudged numbers, no bad partners."
+     },
+     {
+      "h": "Patience and low costs",
+      "d": "few big decisions held for decades beat busy trading."
+     }
+    ]
+   },
+   {
+    "k": "theme",
+    "t": "Business quality over bargain",
+    "b": "A wonderful business at a fair price beats a fair business at a wonderful price. Best told in the letters of 1979, 1989, 2014, 2023."
+   },
+   {
+    "k": "theme",
+    "t": "Price vs. value",
+    "b": "Your return is set by what you pay; the same asset is smart at one price and dumb at another. Best told in the letters of 1990, 2011, 2016."
+   },
+   {
+    "k": "theme",
+    "t": "Mr. Market",
+    "b": "Prices are offers to accept or ignore; others' fear is your opportunity. Best told in the letters of 1986, 1987, 1993, 2008."
+   },
+   {
+    "k": "theme",
+    "t": "Capital allocation",
+    "b": "Keep a dollar only if it creates more than a dollar of value; buy back only below value. Best told in the letters of 1981, 1984, 2012."
+   },
+   {
+    "k": "theme",
+    "t": "Paying with stock",
+    "b": "Issuing shares means selling part of everything you own. Best told in the letters of 1982, 2005, 2014."
+   },
+   {
+    "k": "theme",
+    "t": "Survival first",
+    "b": "Avoid debt and any chance of ruin; any string of gains times zero is zero. Best told in the letters of 1989, 2005, 2010, 2018."
+   },
+   {
+    "k": "theme",
+    "t": "Honest accounting",
+    "b": "Numbers start the analysis; \"adjusted\" earnings and EBITDA hide real costs. Best told in the letters of 1988, 1998, 2002."
+   },
+   {
+    "k": "theme",
+    "t": "People and trust",
+    "b": "Choose managers you admire and leave them alone; no good deal comes from a bad person. Best told in the letters of 1986, 1989, 2021, 2024."
+   },
+   {
+    "k": "theme",
+    "t": "Circle of competence",
+    "b": "Know the edge of what you understand and stay inside it. Best told in the letters of 1990, 1996, 2013."
+   },
+   {
+    "k": "theme",
+    "t": "Costs and patience",
+    "b": "Fees and trading compound against you; few big decisions, held for decades, win. Best told in the letters of 1996, 2016, 2017, 2020."
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "If you could follow only one of these ten ideas for the next decade, which would it be, and what would change first?"
+   }
+  ],
+  "category": "48 years in 10 ideas",
+  "label": "Buffett's Letters"
+ }
+]

@@ -33,7 +33,16 @@ Card kinds, in this order: one `preview`, 2–3 `argument` (the book's thesis), 
 4–8 `lesson`, and a final `reflect`. Argument, concept and case cards run 90–130 words so the
 reader understands each idea, not just its name; lessons and critiques 50–100.
 
-`python scripts/check_lessons.py` checks both shelves; ids must be unique across them.
+## Buffett's Letters
+
+A third shelf (`#buffett`), `site/data/buffett.json`: Warren Buffett's shareholder letters, 1977–2024, as
+decks by era plus a stories deck and a themes deck. Not part of any daily routine. Entries use the
+non-fiction fields plus `span` (shown instead of the year, e.g. "1977–1984"). A card's `b` may be a list of
+strings (shown as bullets), and cards may add `src` (link to the original letter) and `sub` (a small line
+under the title). Kinds: `preview`, `lesson` (one per letter year, with the year's line in `q`), `story`,
+`theme`, `reflect`.
+
+`python scripts/check_lessons.py` checks all three shelves; ids must be unique across them.
 
 ## Run locally
 

@@ -1,7 +1,8 @@
 "use strict";
-// Quick Classics: a library with shelves (Classics at #library, Non-Fiction at #nonfiction) and a
-// swipeable deck of ideas per book (#<id>). Classics live in data/lessons.json, non-fiction in
-// data/nonfiction.json; a book's saved ideas are kept on the device (localStorage).
+// Quick Classics: a library with shelves (Classics at #library, Non-Fiction at #nonfiction, Buffett's
+// Letters at #buffett) and a swipeable deck of ideas per book (#<id>). Classics live in data/lessons.json,
+// non-fiction in data/nonfiction.json, Buffett's letters in data/buffett.json; a book's saved ideas are
+// kept on the device (localStorage).
 const LABEL = {preview:"The big picture", story:"The story", character:"Characters", theme:"Big idea", lesson:"Lesson", reflect:"Reflect", quote:"Key line",
   argument:"The argument", concept:"Key concept", case:"Case study", critique:"The debate"};
 // non-fiction kinds borrow the classics' card colours
@@ -10,13 +11,16 @@ const SHELF = {
   classics:   {hash:"library",    cover:"Today's classic", eyebrow:"A classic a day",
                sub:"Great books, one swipeable idea at a time: the story, the people, the big ideas and what they can teach you."},
   nonfiction: {hash:"nonfiction", cover:"Non-Fiction", eyebrow:"Ideas that changed how we think",
-               sub:"Landmark non-fiction, one swipeable idea at a time: the argument, the key concepts, the evidence behind them and what they mean for you."}
+               sub:"Landmark non-fiction, one swipeable idea at a time: the argument, the key concepts, the evidence behind them and what they mean for you."},
+  buffett:    {hash:"buffett",    cover:"Buffett's Letters", eyebrow:"48 years of shareholder letters",
+               sub:"Warren Buffett's letters to Berkshire Hathaway shareholders, 1977–2024, cut down to the lessons and stories that last."}
 };
+const SHELF_NAME = {classics:"Library", nonfiction:"Non-Fiction", buffett:"Buffett's Letters"};
 const SAVE_KEY = "qc-saved-v2-";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const bm = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>';
 const $ = id => document.getElementById(id);
-let BOOKS = {classics: [], nonfiction: []}, shelf = "classics", book = null, deck = [], cards = [], barEls = [], cur = 0, saved = new Set();
+let BOOKS = {classics: [], nonfiction: [], buffett: []}, shelf = "classics", book = null, deck = [], cards = [], barEls = [], cur = 0, saved = new Set();
 
 function renderLibrary(s){
   shelf = s;
@@ -26,7 +30,8 @@ function renderLibrary(s){
     const a = $("shelf-" + k);
     k === s ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
   }
-  $("q").placeholder = s === "nonfiction" ? "Search non-fiction by title, author or topic" : "Search classics by title or author";
+  $("q").placeholder = s === "nonfiction" ? "Search non-fiction by title, author or topic"
+    : s === "buffett" ? "Search Buffett's letters by title or years" : "Search classics by title or author";
   const q = fold($("q").value.trim());
   document.querySelectorAll("#sort button").forEach(b => b.setAttribute("aria-pressed", b.dataset.sort === SORT));
   // "latest": newest "added" date first (same day: later in the file = newer); "alpha": A–Z by title
@@ -36,7 +41,7 @@ function renderLibrary(s){
   const list = q ? all.filter(l => fold([l.title, l.subtitle, l.author, l.category].join(" ")).includes(q)) : all;
   $("grid").innerHTML = list.length ? list.map((l, i) => `<a class="tile g${i % 4}" href="#${esc(l.id)}">
       <span class="day">${esc(l.category || l.label)} · ${esc(l.minutes)} min</span>
-      <h2>${esc(l.title)}</h2><span class="by">${esc(l.author)} · ${esc(yr(l.year))}</span>
+      <h2>${esc(l.title)}</h2><span class="by">${esc(l.author)} · ${esc(l.span || yr(l.year))}</span>
       <span class="n">${l.cards.length} ideas</span></a>`).join("")
     : `<p class="note">${all.length ? `No books match “${esc($("q").value.trim())}”.` : "No books on this shelf yet."}</p>`;
 }
@@ -73,6 +78,7 @@ function openDeck(l){
   const n = k => l.cards.filter(x => x.k === k).length;
   const legend = l.shelf === "nonfiction"
     ? [[n("concept"), "key concepts"], [n("case"), "case studies"], [n("lesson"), "lessons"]]
+    : l.shelf === "buffett" ? [[n("lesson"), "letters"], [n("story"), "stories"], [n("theme"), "big ideas"]]
     : [[n("story"), "story beats"], [n("character"), "characters"], [n("theme"), "big ideas"], [n("lesson"), "lessons"]];
   deck.forEach((c, i) => {
     const el = document.createElement("article");
@@ -80,7 +86,7 @@ function openDeck(l){
     if (c.k === "cover") {
       el.innerHTML = `<span class="day">${esc(l.category || l.label)} · ${esc(l.minutes)} min read</span><h2>${esc(l.title)}</h2>
         ${l.subtitle ? `<div class="subtitle">${esc(l.subtitle)}</div>` : ""}
-        <div class="by">${esc(l.author)} · ${esc(yr(l.year))}</div>
+        <div class="by">${esc(l.author)} · ${esc(l.span || yr(l.year))}</div>
         <div class="legend">${legend.filter(x => x[0]).map(x => `<span>${x[0]} ${x[1]}</span>`).join("")}</div>`;
     } else if (c.k === "preview") {
       el.innerHTML = `<span class="tag">${LABEL[c.k]}</span><h2>${esc(c.t)}</h2><p>${esc(c.b)}</p>
@@ -88,15 +94,16 @@ function openDeck(l){
         <div class="foot"><span>${esc(l.title)}</span></div>`;
     } else {
       el.innerHTML = `<span class="tag">${LABEL[c.k]}</span><h2>${esc(c.t)}</h2>
-        ${c.q ? `<blockquote>${esc(c.q)}</blockquote>` : ""}<p>${esc(c.b)}</p>
-        <div class="foot"><span>${esc(l.title)}</span>
+        ${c.sub ? `<span class="sub">${esc(c.sub)}</span>` : ""}
+        ${c.q ? `<blockquote>${esc(c.q)}</blockquote>` : ""}${Array.isArray(c.b) ? `<ul class="pts">${c.b.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p>${esc(c.b)}</p>`}
+        <div class="foot">${c.src ? `<a class="src" href="${esc(c.src)}" target="_blank" rel="noopener">Read the letter ↗</a>` : `<span>${esc(l.title)}</span>`}
         <button class="save" data-i="${i}" aria-pressed="${saved.has(i)}">${bm}<span>${saved.has(i) ? "Saved" : "Save idea"}</span></button></div>`;
     }
     stage.appendChild(el);
     const b = document.createElement("span"); b.innerHTML = "<i></i>"; bars.appendChild(b);
   });
   cards = [...stage.children]; barEls = [...bars.children];
-  $("home").textContent = "← " + (l.shelf === "nonfiction" ? "Non-Fiction" : "Library");
+  $("home").textContent = "← " + SHELF_NAME[l.shelf];
   $("lib").hidden = true; $("app").hidden = false; document.body.classList.add("reading");
   document.title = l.title + " · Quick Classics";
   show(0);
@@ -104,7 +111,7 @@ function openDeck(l){
 function closeDeck(s){
   renderLibrary(s);
   $("app").hidden = true; $("lib").hidden = false; document.body.classList.remove("reading"); book = null;
-  document.title = s === "nonfiction" ? "Non-Fiction · Quick Classics" : "Quick Classics";
+  document.title = s === "classics" ? "Quick Classics" : SHELF_NAME[s] + " · Quick Classics";
 }
 const shelfHash = () => SHELF[book ? book.shelf : shelf].hash;
 
@@ -170,12 +177,13 @@ window.addEventListener("mouseup", e => dragEnd(e.clientX));
 
 function route(){
   const id = location.hash.slice(1);
-  const l = [...BOOKS.classics, ...BOOKS.nonfiction].find(x => x.id === id);
+  const l = [...BOOKS.classics, ...BOOKS.nonfiction, ...BOOKS.buffett].find(x => x.id === id);
   if (l) return openDeck(l);
-  closeDeck(id === "nonfiction" ? "nonfiction" : "classics");
+  closeDeck(id === "nonfiction" || id === "buffett" ? id : "classics");
 }
 window.addEventListener("hashchange", route);
 const load = (file, s) => fetch(file).then(r => r.json()).then(d => d.map(b => ({...b, shelf: s})));
-Promise.all([load("data/lessons.json", "classics"), load("data/nonfiction.json", "nonfiction").catch(() => [])])
-  .then(([c, nf]) => { BOOKS = {classics: c, nonfiction: nf}; route(); })
+Promise.all([load("data/lessons.json", "classics"), load("data/nonfiction.json", "nonfiction").catch(() => []),
+             load("data/buffett.json", "buffett").catch(() => [])])
+  .then(([c, nf, bf]) => { BOOKS = {classics: c, nonfiction: nf, buffett: bf}; route(); })
   .catch(() => { $("grid").innerHTML = '<p class="note">The library could not load. Refresh the page to try again.</p>'; });

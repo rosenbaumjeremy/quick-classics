@@ -1,6 +1,7 @@
 """Check the site's book data before publishing. Exit 1 with a list of problems if anything is wrong.
 
-Checks site/data/lessons.json (Classics shelf) and site/data/nonfiction.json (Non-Fiction shelf).
+Checks site/data/lessons.json (Classics), site/data/nonfiction.json (Non-Fiction) and
+site/data/buffett.json (Buffett's Letters).
 
 Usage: python scripts/check_lessons.py            # both shelves
        python scripts/check_lessons.py <path>     # one file; nonfiction rules if its name says so
@@ -12,6 +13,7 @@ import sys
 
 CLASSIC_KINDS = {"preview", "story", "character", "theme", "lesson", "quote", "reflect"}
 NONFICTION_KINDS = {"preview", "argument", "concept", "case", "critique", "lesson", "quote", "reflect"}
+BUFFETT_KINDS = {"preview", "lesson", "story", "theme", "reflect"}
 LONG_KINDS = {"argument", "concept", "case"}  # non-fiction cards that must explain, not just name
 
 errors = []
@@ -31,7 +33,7 @@ def load(path):
     return data
 
 
-def check_common(l, where, kinds, extra_keys=()):
+def check_common(l, where, kinds, extra_keys=(), min_cards=15, list_bodies=False):
     for key, typ in [("id", str), ("label", str), ("title", str), ("author", str),
                      ("year", int), ("minutes", int), ("added", str), ("cards", list), *extra_keys]:
         if not isinstance(l.get(key), typ):
@@ -42,7 +44,7 @@ def check_common(l, where, kinds, extra_keys=()):
     if isinstance(l.get("added"), str) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", l["added"]):
         errors.append(f"{where}: 'added' must be YYYY-MM-DD")
     cards = l.get("cards") if isinstance(l.get("cards"), list) else []
-    if len(cards) < 15:
+    if len(cards) < min_cards:
         errors.append(f"{where}: only {len(cards)} cards")
     for i, c in enumerate(cards):
         cw = f"{where} card {i}"
@@ -52,7 +54,11 @@ def check_common(l, where, kinds, extra_keys=()):
         if c.get("k") not in kinds:
             errors.append(f"{cw}: bad kind {c.get('k')!r}")
         for key in ("t", "b"):
-            if not isinstance(c.get(key), str) or not c[key].strip():
+            v = c.get(key)
+            if key == "b" and list_bodies and isinstance(v, list):  # Buffett year cards: a list of lessons
+                if not v or not all(isinstance(x, str) and x.strip() for x in v):
+                    errors.append(f"{cw}: 'b' list must hold non-empty strings")
+            elif not isinstance(v, str) or not v.strip():
                 errors.append(f"{cw}: '{key}' missing or empty")
         if c.get("k") == "preview":
             if i != 0:
@@ -109,13 +115,27 @@ def check_nonfiction(path):
     return books
 
 
+def check_buffett(path):
+    decks = load(path)
+    for n, l in enumerate(decks):
+        where = f"{os.path.basename(path)} entry {n} ({l.get('id', '?') if isinstance(l, dict) else '?'})"
+        if not isinstance(l, dict):
+            errors.append(f"{where}: not an object")
+            continue
+        check_common(l, where, BUFFETT_KINDS, extra_keys=[("category", str)], min_cards=6, list_bodies=True)
+    return decks
+
+
 if len(sys.argv) > 1:
     p = sys.argv[1]
-    shelves = [(check_nonfiction if "nonfiction" in os.path.basename(p) else check_classics)(p)]
+    name = os.path.basename(p)
+    shelves = [(check_nonfiction if "nonfiction" in name else check_buffett if "buffett" in name else check_classics)(p)]
 else:
     shelves = [check_classics("site/data/lessons.json")]
     if os.path.exists("site/data/nonfiction.json"):
         shelves.append(check_nonfiction("site/data/nonfiction.json"))
+    if os.path.exists("site/data/buffett.json"):
+        shelves.append(check_buffett("site/data/buffett.json"))
 
 if errors:
     print("FAIL:\n  " + "\n  ".join(errors))

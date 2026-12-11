@@ -113,3 +113,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--theme);outline-offs
 .controls button:disabled{opacity:.35;cursor:default}
 .hint{text-align:center;font-size:11px;color:var(--muted);letter-spacing:.05em}
 @media (prefers-reduced-motion: reduce){.card,.bars span i,.tile{transition:none}}
+
+/* Buffett's Letters cards: a source line and a link to the original letter */
+.card .sub{font-size:calc(12px * var(--fs));font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-top:-8px}
+.card a.src{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
