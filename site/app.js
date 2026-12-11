@@ -190,10 +190,13 @@ function pickVoice(){
   let last = ""; try { last = localStorage.getItem("qc-voice") || ""; } catch(e) {}
   const rank = v => (v.name === last ? -10 : 0) + (/natural|neural|premium|enhanced|siri/i.test(v.name) ? 0 : /google (us|uk) english|samantha|daniel|karen|moira/i.test(v.name) ? 1 : v.default ? 2 : 3)
     + (/^en[-_](us|gb)/i.test(v.lang) ? 0 : 0.5) + (v.localService === false || /network/i.test(v.name) ? 4 : 0);
-  ways = [...vs.sort((a, b) => rank(a) - rank(b)).slice(0, 6).map(v => ({voice: v, lang: v.lang})),
-          {voice: null, lang: "en-US"}, {voice: null, lang: "en-GB"}, {voice: null, lang: ""}];
-  if (last === "default:en-US") ways.unshift(ways.splice(ways.length - 3, 1)[0]);
-  if (last === "default:") ways.unshift(ways.pop());
+  // first: just a language and nothing else, as the tanach-summaries reader did (it works on phones that
+  // refuse a chosen voice); then the named English voices; then the phone's own default
+  ways = [{voice: null, lang: "en-US"},
+          ...vs.sort((a, b) => rank(a) - rank(b)).slice(0, 6).map(v => ({voice: v, lang: v.lang})),
+          {voice: null, lang: "en-GB"}, {voice: null, lang: ""}];
+  const lw = ways.findIndex((w, i) => i && (w.voice ? w.voice.name : "default:" + w.lang) === last);
+  if (lw > 0) ways.unshift(ways.splice(lw, 1)[0]);
   voice = ways[0].voice; way = 0; vcount = all.length;
 }
 let vcount = 0;
@@ -222,7 +225,7 @@ function speakSeg(g){
   const w = ways[way] || {voice: null, lang: "en-US"};
   if (w.voice) u.voice = w.voice;
   if (w.lang) u.lang = w.lang;
-  u.rate = rate;
+  if (rate !== 1) u.rate = rate;
   let started = false;
   u.onstart = () => {
     started = true; fails = 0;
@@ -237,12 +240,11 @@ function speakSeg(g){
     // a phone that ignores speech entirely would take ages to walk the whole list, so stop after two silences
     if (way < ways.length - 1 && !(why === "no response" && fails >= 2)) { way++; TTS.cancel(); setTimeout(() => speakSeg(g), 150); return; }
     setListening(false); way = 0;
-    toast(`Read aloud couldn't start on this device (${why}; tried ${fails} ways, ${vcount} voices found). On Android: Settings › Accessibility › Text-to-speech output › Preferred engine: choose "Speech Services by Google", then under its settings install English (United States) voice data, and set the language to English.`);
+    toast(`Read aloud couldn't start on this device (${why}; tried ${fails} ways, ${vcount} voices found; test page: /speech-test.html). On Android: Settings › Accessibility › Text-to-speech output › Preferred engine: choose "Speech Services by Google", then under its settings install English (United States) voice data, and set the language to English.`);
   };
   u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled") fail(e.error || "error"); };
   utter = u;   // keep a reference: Chrome can drop an utterance (and its events) that nothing holds on to
   mark(s.el);
-  if (TTS.paused) TTS.resume();
   TTS.speak(u);
   // some phones swallow speak() without an error or a start event
   clearTimeout(watch);
