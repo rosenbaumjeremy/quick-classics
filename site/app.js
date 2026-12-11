@@ -179,12 +179,12 @@ window.addEventListener("mouseup", e => dragEnd(e.clientX));
 // then move on to the next card until the deck ends. Turning a card by hand restarts reading there.
 const TTS = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window ? window.speechSynthesis : null;
 const RATES = [0.8, 1, 1.2, 1.4, 1.7];
-let listening = false, gen = 0, rate = 1, voice = null, segs = [], segAt = 0;
+let listening = false, gen = 0, rate = 1, voice = null, segs = [], segAt = 0, fails = 0, plain = false, utter = null, watch = 0;
 try { const r = +localStorage.getItem("qc-rate"); if (RATES.includes(r)) rate = r; } catch(e) {}
 function pickVoice(){
   const vs = TTS.getVoices().filter(v => /^en(-|_|$)/i.test(v.lang));
   const rank = v => (/natural|neural|premium|enhanced|siri/i.test(v.name) ? 0 : /google (us|uk) english|samantha|daniel|karen|moira/i.test(v.name) ? 1 : v.default ? 2 : 3)
-    + (/^en[-_](us|gb)/i.test(v.lang) ? 0 : 0.5);
+    + (/^en[-_](us|gb)/i.test(v.lang) ? 0 : 0.5) + (v.localService === false || /network/i.test(v.name) ? 4 : 0);
   voice = vs.sort((a, b) => rank(a) - rank(b))[0] || null;
 }
 // split long text into sentence-sized pieces: some browsers stop speaking after ~15 s in one go
@@ -209,13 +209,34 @@ function speakSeg(g){
     return setListening(false);
   }
   const s = segs[segAt], u = new SpeechSynthesisUtterance(s.t);
-  if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = "en-US";
+  if (voice && !plain) { u.voice = voice; u.lang = voice.lang; } else u.lang = "en-US";
   u.rate = rate;
-  u.onend = () => { if (g === gen) { segAt++; speakSeg(g); } };
-  // a real failure (no voice, blocked audio) stops reading rather than racing through the deck
-  u.onerror = e => { if (g === gen && e.error !== "interrupted" && e.error !== "canceled") setListening(false); };
+  let started = false;
+  u.onstart = () => { started = true; fails = 0; };
+  u.onend = () => { if (g === gen) { clearTimeout(watch); segAt++; speakSeg(g); } };
+  // a failure (voice missing on the phone, blocked audio): try again with the phone's default voice,
+  // then stop and say why, rather than racing through the deck or failing silently
+  const fail = why => {
+    if (g !== gen) return;
+    clearTimeout(watch);
+    if (++fails === 1) { plain = true; TTS.cancel(); setTimeout(() => speakSeg(g), 120); return; }
+    setListening(false);
+    toast(`Read aloud couldn't start on this device (${why}). On Android, check Settings › Accessibility › Text-to-speech output: pick Google's speech engine and install an English voice.`);
+  };
+  u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled") fail(e.error || "error"); };
+  utter = u;   // keep a reference: Chrome can drop an utterance (and its events) that nothing holds on to
   mark(s.el);
+  if (TTS.paused) TTS.resume();
   TTS.speak(u);
+  // some phones swallow speak() without an error or a start event
+  clearTimeout(watch);
+  watch = setTimeout(() => { if (!started && g === gen && !TTS.speaking) fail("no response"); }, 5000);
+}
+function toast(msg){
+  let t = $("toast");
+  if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; t.setAttribute("role", "status"); $("app").appendChild(t); t.onclick = () => t.hidden = true; }
+  t.textContent = msg; t.hidden = false;
+  clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 12000);
 }
 function readFrom(i){
   const g = ++gen;
@@ -225,7 +246,8 @@ function readFrom(i){
 }
 function setListening(on){
   listening = on && !!TTS && !!book;
-  if (!listening) { gen++; if (TTS) TTS.cancel(); mark(null); }
+  if (!listening) { gen++; clearTimeout(watch); if (TTS) TTS.cancel(); mark(null); }
+  else { fails = 0; if ($("toast")) $("toast").hidden = true; }
   const b = $("listen");
   b.setAttribute("aria-pressed", listening); b.setAttribute("aria-label", listening ? "Stop reading aloud" : "Read aloud");
   b.title = b.getAttribute("aria-label"); b.querySelector("span").textContent = listening ? "Stop" : "Listen";
