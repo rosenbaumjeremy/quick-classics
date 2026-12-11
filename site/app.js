@@ -179,14 +179,24 @@ window.addEventListener("mouseup", e => dragEnd(e.clientX));
 // then move on to the next card until the deck ends. Turning a card by hand restarts reading there.
 const TTS = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window ? window.speechSynthesis : null;
 const RATES = [0.8, 1, 1.2, 1.4, 1.7];
-let listening = false, gen = 0, rate = 1, voice = null, segs = [], segAt = 0, fails = 0, plain = false, utter = null, watch = 0;
+let listening = false, gen = 0, rate = 1, voice = null, segs = [], segAt = 0, fails = 0, ways = [], way = 0, utter = null, watch = 0;
 try { const r = +localStorage.getItem("qc-rate"); if (RATES.includes(r)) rate = r; } catch(e) {}
+// Every way this device might speak, best first: its English voices (offline ones before online ones,
+// the voice that worked last time first of all), then no named voice in English, then the phone's own
+// default. Some Android engines refuse a named voice or an English request (a Hebrew-default phone,
+// Samsung's engine), so on a failure reading moves down this list instead of giving up.
 function pickVoice(){
-  const vs = TTS.getVoices().filter(v => /^en(-|_|$)/i.test(v.lang));
-  const rank = v => (/natural|neural|premium|enhanced|siri/i.test(v.name) ? 0 : /google (us|uk) english|samantha|daniel|karen|moira/i.test(v.name) ? 1 : v.default ? 2 : 3)
+  const all = TTS.getVoices(), vs = all.filter(v => /^en(-|_|$)/i.test(v.lang));
+  let last = ""; try { last = localStorage.getItem("qc-voice") || ""; } catch(e) {}
+  const rank = v => (v.name === last ? -10 : 0) + (/natural|neural|premium|enhanced|siri/i.test(v.name) ? 0 : /google (us|uk) english|samantha|daniel|karen|moira/i.test(v.name) ? 1 : v.default ? 2 : 3)
     + (/^en[-_](us|gb)/i.test(v.lang) ? 0 : 0.5) + (v.localService === false || /network/i.test(v.name) ? 4 : 0);
-  voice = vs.sort((a, b) => rank(a) - rank(b))[0] || null;
+  ways = [...vs.sort((a, b) => rank(a) - rank(b)).slice(0, 6).map(v => ({voice: v, lang: v.lang})),
+          {voice: null, lang: "en-US"}, {voice: null, lang: "en-GB"}, {voice: null, lang: ""}];
+  if (last === "default:en-US") ways.unshift(ways.splice(ways.length - 3, 1)[0]);
+  if (last === "default:") ways.unshift(ways.pop());
+  voice = ways[0].voice; way = 0; vcount = all.length;
 }
+let vcount = 0;
 // split long text into sentence-sized pieces: some browsers stop speaking after ~15 s in one go
 const chunks = t => (t.replace(/\s+/g, " ").trim().match(/[^.!?;:]+[.!?;:]*["”’)\]]*\s*|.+$/g) || [])
   .reduce((a, s) => { const last = a[a.length - 1]; (last && (last + s).length < 180) ? a[a.length - 1] = last + s : a.push(s); return a; }, [])
@@ -209,19 +219,25 @@ function speakSeg(g){
     return setListening(false);
   }
   const s = segs[segAt], u = new SpeechSynthesisUtterance(s.t);
-  if (voice && !plain) { u.voice = voice; u.lang = voice.lang; } else u.lang = "en-US";
+  const w = ways[way] || {voice: null, lang: "en-US"};
+  if (w.voice) u.voice = w.voice;
+  if (w.lang) u.lang = w.lang;
   u.rate = rate;
   let started = false;
-  u.onstart = () => { started = true; fails = 0; };
+  u.onstart = () => {
+    started = true; fails = 0;
+    try { localStorage.setItem("qc-voice", w.voice ? w.voice.name : "default:" + w.lang); } catch(e) {}
+  };
   u.onend = () => { if (g === gen) { clearTimeout(watch); segAt++; speakSeg(g); } };
-  // a failure (voice missing on the phone, blocked audio): try again with the phone's default voice,
-  // then stop and say why, rather than racing through the deck or failing silently
+  // a failure (voice missing, engine refuses English, blocked audio): try the next way of speaking,
+  // and only when none works stop and say why, rather than racing through the deck or failing silently
   const fail = why => {
     if (g !== gen) return;
-    clearTimeout(watch);
-    if (++fails === 1) { plain = true; TTS.cancel(); setTimeout(() => speakSeg(g), 120); return; }
-    setListening(false);
-    toast(`Read aloud couldn't start on this device (${why}). On Android, check Settings › Accessibility › Text-to-speech output: pick Google's speech engine and install an English voice.`);
+    clearTimeout(watch); fails++;
+    // a phone that ignores speech entirely would take ages to walk the whole list, so stop after two silences
+    if (way < ways.length - 1 && !(why === "no response" && fails >= 2)) { way++; TTS.cancel(); setTimeout(() => speakSeg(g), 150); return; }
+    setListening(false); way = 0;
+    toast(`Read aloud couldn't start on this device (${why}; tried ${fails} ways, ${vcount} voices found). On Android: Settings › Accessibility › Text-to-speech output › Preferred engine: choose "Speech Services by Google", then under its settings install English (United States) voice data, and set the language to English.`);
   };
   u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled") fail(e.error || "error"); };
   utter = u;   // keep a reference: Chrome can drop an utterance (and its events) that nothing holds on to
@@ -230,7 +246,7 @@ function speakSeg(g){
   TTS.speak(u);
   // some phones swallow speak() without an error or a start event
   clearTimeout(watch);
-  watch = setTimeout(() => { if (!started && g === gen && !TTS.speaking) fail("no response"); }, 5000);
+  watch = setTimeout(() => { if (!started && g === gen && !TTS.speaking) fail("no response"); }, 4000);
 }
 function toast(msg){
   let t = $("toast");
@@ -247,7 +263,7 @@ function readFrom(i){
 function setListening(on){
   listening = on && !!TTS && !!book;
   if (!listening) { gen++; clearTimeout(watch); if (TTS) TTS.cancel(); mark(null); }
-  else { fails = 0; if ($("toast")) $("toast").hidden = true; }
+  else { fails = 0; pickVoice(); if ($("toast")) $("toast").hidden = true; }
   const b = $("listen");
   b.setAttribute("aria-pressed", listening); b.setAttribute("aria-label", listening ? "Stop reading aloud" : "Read aloud");
   b.title = b.getAttribute("aria-label"); b.querySelector("span").textContent = listening ? "Stop" : "Listen";
