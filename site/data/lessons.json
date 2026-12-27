@@ -10468,5 +10468,665 @@
     "b": "Where in your life are you, like Archer at the Lime Rock lighthouse, waiting for a sign before you act, and what would it look like today to make the choice yourself instead of letting the people around you quietly make it for you?"
    }
   ]
+ },
+ {
+  "id": "day-50",
+  "label": "Day 50",
+  "title": "The Tempest",
+  "author": "William Shakespeare",
+  "year": 1611,
+  "minutes": 12,
+  "added": "2026-12-27",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else, remember this:",
+    "pts": [
+     {
+      "h": "Mercy is the highest use of power",
+      "d": "with his enemies at his feet, Prospero forgives instead of taking revenge."
+     },
+     {
+      "h": "Wrongs repeat until someone breaks the pattern",
+      "d": "Antonio's usurpation of Prospero is copied in his plot to make Sebastian king."
+     },
+     {
+      "h": "Ownership and power raise hard questions",
+      "d": "Caliban's claim that the island was his has made the play a lasting reflection on conquest."
+     },
+     {
+      "h": "All of life is a passing show",
+      "d": "Prospero's masque speech compares the world itself to a dream that fades."
+     }
+    ]
+   },
+   {
+    "k": "story",
+    "t": "A storm made by magic",
+    "b": "A ship carrying Alonso, King of Naples, his son Ferdinand, his brother Sebastian, his counsellor Gonzalo and Antonio, Duke of Milan, is caught in a terrifying storm off a remote Mediterranean island. The sailors curse the noble passengers for getting in the way; the ship seems to split apart. On the island, a young woman named Miranda watches in horror and begs her father to calm the waters if he raised them. He did. Her father is Prospero, a magician, and the tempest is his doing. He assures her that not one soul aboard has been harmed."
+   },
+   {
+    "k": "story",
+    "t": "Prospero tells his story",
+    "b": "Prospero now tells Miranda, for the first time, who they are. Twelve years earlier he was Duke of Milan, but he buried himself in his books and left the government to his brother Antonio. Antonio, growing ambitious, plotted with Alonso of Naples, Milan's old enemy, to depose him. Prospero and the three-year-old Miranda were set adrift in a rotten boat. Only the kindness of old Gonzalo, who secretly gave them food, clothes and Prospero's precious books, saved them. Now fortune has brought his enemies close to the island, and he means to use the moment."
+   },
+   {
+    "k": "story",
+    "t": "Ariel and Caliban",
+    "b": "Prospero is served by two very different beings. Ariel is an airy spirit whom Prospero freed from a cloven pine where the witch Sycorax had imprisoned him; in return Ariel must serve him for a set term, and he raised the storm on command. Ariel longs for his liberty, and Prospero promises it soon. Caliban, Sycorax's son, is an earthy creature who once showed Prospero the island's springs and fruits and was taught language in return. After he tried to assault Miranda, Prospero enslaved him. Caliban curses them both and claims the island as his own by inheritance."
+   },
+   {
+    "k": "story",
+    "t": "Ferdinand and Miranda",
+    "b": "Ariel, invisible, leads Ferdinand across the island with enchanting music. The prince, who believes his father drowned, meets Miranda, and the two fall in love at first sight; she has never seen any man but her father and Caliban. Prospero is delighted, since a match would unite Milan and Naples, but he decides the young man must not win her too easily. He accuses Ferdinand of being a spy, freezes his sword with magic and sets him to work hauling logs. Ferdinand gladly accepts the labour because Miranda is near, and she secretly tries to help him."
+   },
+   {
+    "k": "story",
+    "t": "A second plot among the lords",
+    "b": "Elsewhere on the island, Alonso grieves for his son, whom he thinks is dead. Gonzalo tries to cheer everyone by describing the ideal commonwealth he would create on the island, while Antonio and Sebastian mock him. When Ariel sends the others to sleep, Antonio tempts Sebastian to murder his brother Alonso and seize the crown of Naples, just as Antonio once seized Milan. The two draw their swords, but Ariel wakes Gonzalo in time, and the conspirators invent a story about hearing wild beasts. Shakespeare shows usurpation repeating itself like a pattern."
+   },
+   {
+    "k": "story",
+    "t": "Caliban finds new masters",
+    "b": "Caliban, gathering wood, meets Trinculo, the king's jester, and Stephano, his drunken butler, both of whom survived the wreck. Stephano gives Caliban wine, and Caliban, thinking him a god, swears to serve him instead of Prospero. Together the three hatch a comic but murderous plan: Caliban will lead them to Prospero while he sleeps; they will burn his books, kill him and make Stephano king of the island, with Miranda as his queen. Ariel, listening unseen, mimics their voices to set them quarrelling, and reports everything to Prospero."
+   },
+   {
+    "k": "story",
+    "t": "Log-bearing and a pledge",
+    "b": "Ferdinand carries logs, saying that sweet thoughts of Miranda make the work light. Miranda begs him to rest and offers to carry them herself. In a tender exchange they confess their love and promise to marry. Prospero, watching unseen, is moved, and his testing turns to blessing. He releases Ferdinand, approves the match and gives the couple his consent, warning Ferdinand gravely not to break Miranda's virginity before the wedding. The love plot is, in a sense, Prospero's plan, but it is also genuinely their own."
+   },
+   {
+    "k": "story",
+    "t": "The vanishing banquet",
+    "b": "The weary lords stumble upon strange shapes that lay out a magnificent banquet. Just as they move to eat, Ariel appears as a harpy, a monstrous winged creature, and the feast vanishes. Ariel denounces Alonso, Antonio and Sebastian as three men of sin who drove good Prospero from Milan, and declares that the sea has taken Ferdinand in punishment. Alonso is shattered by guilt and runs off, wishing to drown himself beside his son. Antonio and Sebastian, defiant, draw their swords against the spirits, and Gonzalo fears for their sanity."
+   },
+   {
+    "k": "story",
+    "t": "A masque interrupted",
+    "b": "To celebrate the betrothal, Prospero has his spirits perform a masque, a courtly pageant in which the goddesses Iris, Ceres and Juno bless the couple with prosperity and fertility, and nymphs and reapers dance. In the middle of it Prospero suddenly remembers Caliban's plot and breaks off the show. Seeing Ferdinand startled, he gives a famous speech: the whole spectacle, and the great globe itself, will dissolve and leave nothing behind, for life itself is like a dream. He then sets dogs made of spirits on Caliban, Stephano and Trinculo, who are distracted by fine clothes."
+   },
+   {
+    "k": "quote",
+    "t": "Such stuff as dreams are made on",
+    "q": "We are such stuff / As dreams are made on, and our little life / Is rounded with a sleep.",
+    "b": "Prospero speaks these lines as he dissolves the masque. They reach beyond the play to every theatre, every life and the whole world, and many readers hear in them Shakespeare's own farewell to his art."
+   },
+   {
+    "k": "story",
+    "t": "Kindness over vengeance",
+    "b": "All of Prospero's enemies are now in his power, held spellbound in a grove. Ariel tells him that if he could see them, especially weeping old Gonzalo, his own feelings would soften; Ariel himself would, were he human. Moved, Prospero decides that the rarer action is in virtue rather than vengeance. Since they are penitent, he will go no further. He makes a magnificent speech renouncing his magic: he will break his staff, bury it deep and drown his book. Then he puts on his ducal robes to meet his old enemies as Duke of Milan."
+   },
+   {
+    "k": "story",
+    "t": "Revelation and forgiveness",
+    "b": "Prospero reveals himself to the astonished lords. He embraces Gonzalo, forgives Alonso, who gladly restores his dukedom, and forgives Antonio, though coldly, warning Sebastian and Antonio that he knows of their plot. Then he draws back a curtain to reveal Ferdinand and Miranda playing chess. Alonso is overjoyed to find his son alive, and Miranda, seeing so many people, exclaims at the brave new world that has such people in it. Prospero gently notes that it is new to her. The ship, it turns out, is safe in harbour and its crew asleep."
+   },
+   {
+    "k": "story",
+    "t": "Freedom and farewell",
+    "b": "Caliban, Stephano and Trinculo are brought in, drunk and bruised. Prospero calls Caliban this thing of darkness and acknowledges it as his own; Caliban vows to be wiser and seek grace. Prospero promises to tell his story that night and sail home to Milan, where every third thought will be his grave. He frees Ariel at last. Then, alone on stage, he speaks an epilogue to the audience: his magic is gone, and only their applause and prayers can release him from the island. The play ends with a plea for indulgence."
+   },
+   {
+    "k": "character",
+    "t": "Prospero: the magician who chooses mercy",
+    "b": "Prospero controls nearly everything that happens, raising storms, arranging meetings and staging shows. He can be harsh, impatient and tyrannical toward Ariel and Caliban. Yet his greatest act is not a spell but a choice: to forgive. Many readers see him as Shakespeare's self-portrait, an artist who directs everyone's lives on a little stage and then lays down his power."
+   },
+   {
+    "k": "character",
+    "t": "Ariel and Caliban: two kinds of servant",
+    "b": "Ariel is quick, airy and obedient, longing for a freedom he finally wins. Caliban is earthy, resentful and sometimes brutal, yet he speaks some of the play's most beautiful lines about the island's sounds and sweet airs. Together they raise hard questions about service, ownership and who has the right to rule a land that was there before the newcomers arrived."
+   },
+   {
+    "k": "character",
+    "t": "Miranda: wonder before the world",
+    "b": "Miranda has grown up knowing only her father and Caliban, and she meets the world with compassion and delight. She weeps for the shipwrecked sailors, defies her father to help Ferdinand and greets a court of schemers as a brave new world. Her innocence is touching, and Shakespeare lets the audience see the irony that her new world is full of old sins."
+   },
+   {
+    "k": "theme",
+    "t": "Power, control and letting go",
+    "b": "Prospero has total power on the island, and the play asks what he will do with it. He could take revenge on those who wronged him. Instead he uses his magic to bring them to repentance, then gives up his magic entirely. The play suggests that the highest use of power is to restore others and then to relinquish control."
+   },
+   {
+    "k": "theme",
+    "t": "Colonisation and who owns the island",
+    "b": "Caliban says the island was his by his mother's right, taken from him by Prospero, who taught him language only to command him. Written as Europeans were colonising the Americas, the play has been read as a reflection on conquest. Modern productions often present Caliban sympathetically as a dispossessed native, while others see him simply as unruly nature."
+   },
+   {
+    "k": "theme",
+    "t": "Art, illusion and the theatre",
+    "b": "Prospero's magic resembles a playwright's art: he creates storms, banquets and pageants that are only illusions, yet they change people. The masque speech compares the world itself to a dissolving show. The epilogue, asking for applause, makes the audience part of the play. The Tempest is partly about the power and limits of imagination."
+   },
+   {
+    "k": "lesson",
+    "t": "Forgiveness is the stronger move",
+    "b": "Prospero had his enemies at his mercy and chose virtue over vengeance. When you have the upper hand over someone who wronged you, consider what you actually want: their suffering, or the wrong set right. Forgiveness can achieve the second without costing you your character."
+   },
+   {
+    "k": "lesson",
+    "t": "Keep your promises to those who serve you",
+    "b": "Ariel serves faithfully because Prospero has promised freedom, and Prospero keeps his word. If you lead others, notice what you have promised them and when. Delivering on those promises is what turns obedience into loyalty."
+   },
+   {
+    "k": "lesson",
+    "t": "Watch for patterns that repeat",
+    "b": "Antonio usurped Prospero and then urged Sebastian to usurp Alonso. Wrongs tend to repeat when no one interrupts the pattern. If a harmful habit keeps appearing in your family or workplace, naming it may be the first step to breaking it."
+   },
+   {
+    "k": "lesson",
+    "t": "Easy prizes are lightly valued",
+    "b": "Prospero makes Ferdinand haul logs so he will value Miranda. You need not set artificial obstacles, but things gained with effort tend to mean more. When something matters to you, invest work in it, and you will cherish it more."
+   },
+   {
+    "k": "lesson",
+    "t": "Know when to lay down your tools",
+    "b": "Prospero breaks his staff and drowns his book once his work is done. Holding on to power, a role or a project past its time can trap us. Ask what you are ready to hand over, so that you, like Prospero, can go home."
+   },
+   {
+    "k": "lesson",
+    "t": "Look with wonder, but with open eyes",
+    "b": "Miranda's brave new world is a crowd of schemers and penitents. Keep her delight in people, but pair it with discernment. Seeing others' faults clearly need not stop you from welcoming them with generosity."
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Is there someone you could hold a grudge against today, someone you could make suffer if you chose? What would it mean, like Prospero, to decide that the rarer action is in virtue, not vengeance?"
+   }
+  ]
+ },
+ {
+  "id": "day-51",
+  "label": "Day 51",
+  "title": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "year": 1597,
+  "minutes": 11,
+  "added": "2026-12-27",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else, remember this:",
+    "pts": [
+     {
+      "h": "Inherited hatred destroys the young first",
+      "d": "a feud no one can explain kills Mercutio, Tybalt, Paris and the lovers."
+     },
+     {
+      "h": "Haste turns love into tragedy",
+      "d": "four days from meeting to death; the Friar warns that those who run fast stumble."
+     },
+     {
+      "h": "Choices, not only stars, decide our fate",
+      "d": "Romeo's revenge and Capulet's temper drive the disaster as much as fortune."
+     },
+     {
+      "h": "Plans that hang on secrecy break easily",
+      "d": "one undelivered letter is all it takes to bring the lovers to the tomb."
+     }
+    ]
+   },
+   {
+    "k": "story",
+    "t": "A feud in Verona",
+    "b": "Renaissance Verona, in hot summer. Two noble families, the Montagues and the Capulets, have hated each other for so long that no one remembers why. A brawl between their servants spills onto the streets, drawing in Benvolio, a peace-loving Montague, and Tybalt, Juliet's fiery Capulet cousin. Prince Escalus stops the fight and declares that anyone who disturbs the peace again will pay with his life. Meanwhile young Romeo Montague is moping, lovesick for a woman named Rosaline who has sworn to stay chaste. His friends Benvolio and Mercutio want to cure him of his gloom."
+   },
+   {
+    "k": "story",
+    "t": "A match proposed, a party planned",
+    "b": "Count Paris, a kinsman of the Prince, asks Lord Capulet for the hand of his daughter Juliet, not yet fourteen. Capulet tells him to wait, but invites him to a feast that night to woo her. Juliet's mother urges her to consider Paris, and her talkative Nurse, who has raised her, praises the match. Romeo and his friends, learning that Rosaline will be at the feast, decide to slip in masked. On the way Mercutio delivers a dazzling speech about Queen Mab, the fairy who brings dreams, and Romeo admits to a feeling that the night will begin something fatal."
+   },
+   {
+    "k": "story",
+    "t": "Love at first sight",
+    "b": "At the Capulet feast Romeo sees Juliet and forgets Rosaline instantly. Tybalt recognises Romeo's voice and wants to fight, but old Capulet forbids it in his house, and Tybalt leaves seething with resentment. Romeo and Juliet meet, speak in a shared sonnet and kiss. Only afterward does each learn the other's name: Romeo discovers that Juliet is a Capulet, Juliet that Romeo is a Montague, the son of her family's enemy. Her only love, she says, has sprung from her only hate. The whole tragedy is contained in that moment of recognition."
+   },
+   {
+    "k": "story",
+    "t": "The balcony",
+    "b": "That night Romeo leaves his friends and climbs into the Capulet orchard. Juliet appears at her window and, believing herself alone, wonders why he must be a Montague: a name is only a name, and a rose would smell as sweet by any other. Romeo answers her from the darkness. They declare their love, and Juliet, fearing he will think her too quick, asks whether his intentions are honourable. They agree to marry. Romeo leaves at dawn to ask the help of Friar Laurence, his confessor, while the Nurse will carry messages between them."
+   },
+   {
+    "k": "story",
+    "t": "A secret marriage",
+    "b": "Friar Laurence, gathering herbs, is astonished that Romeo has so quickly forgotten Rosaline, but agrees to marry the couple, hoping the union will end the families' feud. Romeo sends word through the Nurse, who teases Juliet before revealing the plan. That afternoon Juliet goes to the Friar's cell, supposedly for confession, and the two are married in secret. The Friar warns them that violent delights have violent ends and urges them to love moderately. Neither family knows. Juliet goes home to wait for night, when Romeo will come to her."
+   },
+   {
+    "k": "story",
+    "t": "Mercutio's death",
+    "b": "In the heat of the same afternoon, Tybalt seeks out Romeo to fight him for coming to the feast. Romeo, now secretly Tybalt's kinsman by marriage, refuses and speaks warmly to him. Mercutio, disgusted by what looks like cowardice, draws on Tybalt himself. Romeo steps between them, and Tybalt stabs Mercutio under Romeo's arm. Dying, Mercutio jokes bitterly and curses both houses. Enraged and ashamed, Romeo pursues Tybalt and kills him. Realising what he has done, he cries that he is fortune's fool, and flees as the citizens gather."
+   },
+   {
+    "k": "quote",
+    "t": "A plague on both your houses",
+    "q": "A plague o' both your houses!",
+    "b": "Mercutio, belonging to neither family, dies for their quarrel, and with his curse the play turns from comedy to tragedy. From this moment events accelerate toward disaster."
+   },
+   {
+    "k": "story",
+    "t": "Banished",
+    "b": "The Prince, hearing that Tybalt killed Mercutio first, spares Romeo's life but banishes him from Verona forever. Juliet, learning from the Nurse that Romeo has killed her cousin, is torn between grief and loyalty, then decides her husband comes first; banishment, she says, is worse than ten thousand deaths. Romeo, hiding at the Friar's, threatens to kill himself, but the Friar scolds him into calm and makes a plan: he will spend one night with Juliet and then go to Mantua, until the Friar can reveal the marriage and win a pardon."
+   },
+   {
+    "k": "story",
+    "t": "One night, then Paris",
+    "b": "Romeo and Juliet spend their wedding night together and part at dawn, arguing tenderly over whether the bird they hear is the nightingale or the lark. Meanwhile Lord Capulet, thinking Juliet is weeping for Tybalt, decides to cheer her by marrying her to Paris in just three days. When Juliet refuses, he flies into a rage, threatening to throw her into the streets. Her mother will not help, and even the Nurse advises her to marry Paris and forget Romeo. Juliet, now completely alone, resolves to go to Friar Laurence, ready to die rather than betray her marriage."
+   },
+   {
+    "k": "story",
+    "t": "The Friar's potion",
+    "b": "Friar Laurence gives Juliet a desperate remedy: a potion that will make her appear dead for forty-two hours. She will be laid in the Capulet tomb, and the Friar will send a letter to Romeo in Mantua so that he can come and take her away when she wakes. Juliet agrees to the wedding with Paris, then, alone in her room, fights her terror of waking among corpses and Tybalt's body before drinking the potion. The next morning the Nurse finds her apparently dead, and the wedding preparations become a funeral."
+   },
+   {
+    "k": "story",
+    "t": "The letter that never arrived",
+    "b": "The Friar's messenger, Friar John, is held in quarantine because of a suspected plague and never reaches Romeo. Instead, Romeo's servant Balthasar hurries to Mantua with the news that Juliet is dead. Romeo, crying that he defies the stars, buys poison from a poor apothecary and rides to Verona to die beside her. Friar Laurence, learning that his letter failed, rushes to the tomb to be there when Juliet wakes. Everything depends now on timing, and timing has turned against the lovers."
+   },
+   {
+    "k": "story",
+    "t": "In the tomb",
+    "b": "At the Capulet monument Romeo meets Paris, who has come to mourn Juliet and thinks Romeo means to desecrate the grave. They fight, and Romeo kills him, then lays him in the tomb as Paris asks. Gazing at Juliet, whose beauty seems untouched by death, Romeo drinks the poison and dies with a kiss. Moments later Juliet wakes. The Friar arrives, sees the bodies and begs her to come away, but flees at a noise. Juliet finds the empty cup, kisses Romeo's lips hoping for poison, and stabs herself with his dagger."
+   },
+   {
+    "k": "story",
+    "t": "Reconciliation over the bodies",
+    "b": "The watch summons the Prince and the two families. Lady Montague, Romeo's mother, has died of grief at his exile. Friar Laurence tells the whole story, confirmed by Romeo's letter to his father. The Prince rebukes both families: heaven has found a way to kill their joys with love. Capulet and Montague finally clasp hands and promise to raise golden statues of each other's children. The Prince closes the play, saying there was never a story of more woe than that of Juliet and her Romeo."
+   },
+   {
+    "k": "character",
+    "t": "Romeo: all heart, no brakes",
+    "b": "Romeo feels everything at full strength: lovesick for Rosaline, then transformed by Juliet, then savage in revenge for Mercutio, then suicidal in exile. His passion makes him a great lover and a disastrous decision-maker. Again and again he acts before he thinks, and the play shows how sincerity without patience can destroy what it loves."
+   },
+   {
+    "k": "character",
+    "t": "Juliet: the braver of the two",
+    "b": "Juliet begins as an obedient girl of thirteen and grows fast. She is the more practical lover, asking about marriage and wary of rash vows, and she faces alone her parents' rage, the Nurse's betrayal and the terror of the tomb. Her courage and clear thinking make her one of Shakespeare's most remarkable young heroines."
+   },
+   {
+    "k": "character",
+    "t": "Mercutio and the Nurse: the comic voices",
+    "b": "Mercutio, quick-witted and mocking, and the Nurse, bawdy and rambling, bring laughter into the play. Both also fail the lovers in their way: Mercutio by forcing the fight that leads to exile, the Nurse by advising Juliet to marry Paris. Their deaths and betrayals mark the moments when comedy collapses into tragedy."
+   },
+   {
+    "k": "theme",
+    "t": "Hatred's cost",
+    "b": "The feud between the families has no stated cause, yet it shapes everything: the brawls, Tybalt's anger, the need for secrecy, Romeo's exile. The lovers die because of a hatred they never chose. Only over their bodies do the parents reconcile. Shakespeare suggests that inherited hatred destroys the young first."
+   },
+   {
+    "k": "theme",
+    "t": "Haste and timing",
+    "b": "The play is crowded into about four days. Romeo and Juliet meet, marry, part and die almost at once, and the Friar warns that those who run fast stumble. A delayed letter, a few minutes in the tomb, a hasty wedding date: tragedy grows from speed and bad timing as much as from fate."
+   },
+   {
+    "k": "theme",
+    "t": "Fate or choice?",
+    "b": "The prologue calls them star-crossed lovers, as if their deaths are written in the heavens. Yet each disaster also comes from human choices: Romeo's revenge, Capulet's temper, the Friar's risky plan. The play leaves readers to weigh how far we are ruled by fortune and how far by our own impulsive decisions."
+   },
+   {
+    "k": "lesson",
+    "t": "Pause before revenge",
+    "b": "Romeo's fury at Mercutio's death leads him to kill Tybalt and destroy his own future in a minute. When you feel an overwhelming urge to retaliate, wait. Even a short delay can stop a feeling from turning into an action you cannot undo."
+   },
+   {
+    "k": "lesson",
+    "t": "Don't inherit other people's grudges",
+    "b": "No one in Verona remembers why the feud began, but everyone fights it. Look at the rivalries you have absorbed from family, school or work, and ask whether they are truly yours. You may be carrying a quarrel that should have ended long ago."
+   },
+   {
+    "k": "lesson",
+    "t": "Secret plans are fragile",
+    "b": "The Friar's scheme depends on a single letter, and when it fails no one else knows the truth. When something important depends on secrecy, it has no safety net. Tell trusted people what they need to know, so a single failure does not become a disaster."
+   },
+   {
+    "k": "lesson",
+    "t": "Listen to the young",
+    "b": "Capulet roars at Juliet without asking why she resists the marriage. Had he listened, the tragedy might have been avoided. When a young person refuses something firmly, take the refusal as information, not defiance, and ask what lies behind it."
+   },
+   {
+    "k": "lesson",
+    "t": "Love deserves patience",
+    "b": "The Friar warns that violent delights have violent ends. Intense feeling is precious, but big decisions made in a rush, about marriage, careers or money, often go wrong. Let strong emotion guide what you care about, and patience guide what you do about it."
+   },
+   {
+    "k": "lesson",
+    "t": "Be a reliable ally",
+    "b": "The Nurse's advice to forget Romeo leaves Juliet utterly alone. When someone you care about faces a hard choice, they need loyalty more than convenient counsel. Being steady when it is inconvenient is what makes you someone people can trust."
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Is there a quarrel in your family, workplace or community that continues mostly because no one remembers how to stop it? What small gesture, like Capulet and Montague's handshake, could you make before it costs something you cannot replace?"
+   }
+  ]
+ },
+ {
+  "id": "day-52",
+  "label": "Day 52",
+  "title": "Little Women",
+  "author": "Louisa May Alcott",
+  "year": 1868,
+  "minutes": 12,
+  "added": "2026-12-27",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else, remember this:",
+    "pts": [
+     {
+      "h": "Character matters more than circumstance",
+      "d": "the poor March family gives away its Christmas breakfast and grows richer in spirit."
+     },
+     {
+      "h": "A woman can choose her own path",
+      "d": "Jo refuses Laurie, writes her way to an honest voice and marries for love on her own terms."
+     },
+     {
+      "h": "Growing up means mastering our faults",
+      "d": "Jo's temper, Amy's vanity and Meg's longing for luxury each become lessons."
+     },
+     {
+      "h": "Love and loss shape who we become",
+      "d": "Beth's death leads Jo to a deeper kind of writing and a new role at home."
+     }
+    ]
+   },
+   {
+    "k": "story",
+    "t": "Christmas without presents",
+    "b": "Concord, Massachusetts, during the American Civil War. The four March sisters, Meg, Jo, Beth and Amy, are spending Christmas without their father, who is serving as an army chaplain, and with little money, since the family lost its fortune. Meg, sixteen and pretty, misses fine things; Jo, fifteen, a tomboy and would-be writer, wishes she were a boy; gentle Beth loves music and home; and Amy, the youngest, longs for elegance. Guided by their wise mother, whom they call Marmee, they give their Christmas breakfast to a poor German family, the Hummels, and resolve to improve their characters."
+   },
+   {
+    "k": "story",
+    "t": "The boy next door",
+    "b": "Next door, in a grand house, lives old Mr. Laurence and his lonely grandson, Theodore, called Laurie. Jo meets him at a New Year's dance, where she hides behind a curtain to conceal a scorched dress, and the two become fast friends. Laurie, an orphan raised in Europe, adores the cheerful March household and is soon part of the family. Mr. Laurence, gruff at first, is won over by shy Beth, who loves his grand piano; he gives her a little piano of her own. The sisters start a secret club, the Pickwick Club, with Laurie as a member, producing their own newspaper."
+   },
+   {
+    "k": "story",
+    "t": "Lessons of girlhood",
+    "b": "The first part of the novel follows the girls' small trials and lessons. Meg visits wealthy friends, the Moffats, and lets them dress her up in borrowed finery, then feels ashamed when Laurie disapproves. Amy is struck by her teacher for trading pickled limes and leaves school. Jo, furious after Amy burns the manuscript of her book, refuses to forgive her and nearly lets her drown when Amy falls through thin ice. Marmee confides that she too has a temper she has fought all her life, and Jo learns to master her anger. Each girl wrestles with her particular burden."
+   },
+   {
+    "k": "story",
+    "t": "Jo's first story",
+    "b": "Jo spends hours in the attic scribbling stories, and one autumn day she slips into town on a secret errand. She has submitted two stories to a newspaper, and to her delight one is printed. At home she reads it aloud to her sisters without revealing the author, and they praise it warmly before she confesses it is hers. The family is thrilled. It is a small beginning, but it fuels Jo's dream of independence: she resolves to earn her own living by writing and to help support her family."
+   },
+   {
+    "k": "story",
+    "t": "Mr. Brooke and the telegram",
+    "b": "Laurie's tutor, John Brooke, quietly falls in love with Meg. Then a telegram arrives: Mr. March is gravely ill in a Washington hospital. Marmee must go to him but lacks the money. Jo cuts off and sells her long, beautiful hair, her one vanity, to help pay for the journey, and Mr. Brooke accompanies Marmee. While she is away the girls slip in their duties, all except Beth, who continues visiting the Hummels. There she catches scarlet fever from a baby who dies in her arms."
+   },
+   {
+    "k": "story",
+    "t": "Beth's illness and Father's return",
+    "b": "Beth falls dangerously ill, and Amy is sent to stay with their crotchety Aunt March so she will not catch the fever. Jo nurses Beth devotedly, and finally sends for Marmee. On the night the doctor fears is the crisis, Beth's fever breaks, and she recovers, though she is left frail. At Christmas Mr. March comes home. Meanwhile Mr. Brooke proposes to Meg, and after a comic scene in which Aunt March forbids the match and Meg defends him, she accepts. Jo is dismayed at losing her sister to marriage. The first volume ends with the family reunited."
+   },
+   {
+    "k": "quote",
+    "t": "Learning to sail",
+    "q": "I'm not afraid of storms, for I'm learning how to sail my ship.",
+    "b": "Amy says this in the novel's second part, and it sums up how all the March girls face hardship. It became one of the most quoted lines in the book."
+   },
+   {
+    "k": "story",
+    "t": "Meg's household",
+    "b": "Three years later, Meg marries John Brooke and moves into a small house, the Dovecote. Married life brings new lessons: she ruins a batch of jelly, spends too much on silk for a dress and quarrels with John about money, then learns to make up and to manage their modest income. When twins arrive, Demi and Daisy, Meg pours all her attention into the babies and neglects her husband, until Marmee advises her to make home a place John wants to be. Meg's story shows domestic life as its own education in patience and partnership."
+   },
+   {
+    "k": "story",
+    "t": "Jo writes",
+    "b": "Jo pursues her writing, first selling sensational stories to weekly papers for money. Her novel is published after she cuts it to please critics, and the mixed reviews teach her that pleasing everyone is impossible. Meanwhile Laurie goes to college and falls in love with her. Sensing what is coming and not returning his feelings, Jo moves to New York to work as a governess in a boarding house, hoping that absence will cool his passion. There she meets Friedrich Bhaer, a poor, kind German professor, who gently tells her that sensational stories are beneath her talent."
+   },
+   {
+    "k": "story",
+    "t": "Laurie refused",
+    "b": "Jo returns home for Laurie's college graduation, and he finally declares his love. Jo refuses him as kindly as she can: they are too alike, both hot-tempered and strong-willed, and she loves him only as a friend. Laurie is heartbroken. His grandfather takes him to Europe to recover. Jo feels lonely and wonders whether she has made a mistake, but she remains sure that she could not have made him happy. Many readers have argued with her ever since; Alcott, who wanted Jo to stay single, deliberately refused the expected romance."
+   },
+   {
+    "k": "story",
+    "t": "Amy in Europe",
+    "b": "Amy, meanwhile, travels in Europe with their aunt and cousin, studying art. She realises that she has talent but not genius, and decides to give up painting as a career. She is courted by the wealthy Fred Vaughn and considers marrying him for money. In Nice she meets Laurie, idle and moping, and scolds him for wasting his life. Stung, he goes to work for his grandfather. Amy refuses Fred, and when Laurie returns to her after news of a family loss, the two fall in love and marry quietly in Europe."
+   },
+   {
+    "k": "story",
+    "t": "Beth's farewell",
+    "b": "At home, Beth's health, never fully restored, is failing. During a summer at the seashore, she tells Jo that she knows she will not get well and is not afraid. Jo devotes herself to her sister, and the family gathers around Beth as she slowly weakens. She dies peacefully in the spring. Her death changes Jo profoundly: she takes on Beth's role in the household, caring for her parents, and finds a new, deeper kind of writing, simple stories from the heart that her father encourages her to publish."
+   },
+   {
+    "k": "story",
+    "t": "Under the umbrella",
+    "b": "Lonely and grieving, Jo is surprised one autumn day by Professor Bhaer, who has come to Concord on business. He visits often, and the family warms to him. Jo realises she loves him. Under an umbrella in the rain, he proposes, and Jo accepts. They wait a year while he works to earn enough to marry. When Aunt March dies and leaves Jo her large house, Plumfield, Jo and Friedrich turn it into a school for boys. The family gathers there years later at an apple-picking, Marmee surrounded by her daughters and grandchildren, content."
+   },
+   {
+    "k": "character",
+    "t": "Jo March: the writer who wouldn't conform",
+    "b": "Jo is fierce, funny, impatient and ambitious, longing to write and to be free of the rules that bind girls. Based partly on Alcott herself, she struggles with her temper and with the expectation that she must marry. Her choice of Bhaer over Laurie, and of honest stories over sensational ones, shows her growth into her own kind of woman."
+   },
+   {
+    "k": "character",
+    "t": "Beth March: quiet strength",
+    "b": "Shy, gentle Beth is the heart of the family. She asks little for herself, plays her piano, cares for her dolls and the poor, and catches the fever that weakens her while helping others. Her calm acceptance of death is the emotional centre of the second half, and it teaches Jo what home and love really mean."
+   },
+   {
+    "k": "character",
+    "t": "Amy and Meg: growing into themselves",
+    "b": "Amy, vain and spoilt at first, becomes graceful and practical, learning that elegance matters less than character. Meg, who longs for luxury, finds contentment in a modest marriage. Both show that growing up means accepting limits and choosing what truly matters, rather than chasing what others admire."
+   },
+   {
+    "k": "theme",
+    "t": "Character over circumstance",
+    "b": "The Marches are poor, but the novel insists that goodness, work and love matter more than money. Marmee teaches her daughters to master their faults, and each chapter is a small lesson in self-improvement. The book's moral seriousness is softened by warmth and humour, which keeps it from feeling like a sermon."
+   },
+   {
+    "k": "theme",
+    "t": "Women's choices",
+    "b": "Alcott shows four different paths: Meg's marriage, Jo's career and late love, Beth's domestic devotion and Amy's artistic and social ambition. The novel treats each with respect. Jo's longing to write and her reluctance to marry made her a model for generations of readers who wanted lives beyond what society expected."
+   },
+   {
+    "k": "theme",
+    "t": "Family as a school of love",
+    "b": "The March home, with all its quarrels and sacrifices, is where the girls learn to forgive, to give and to grow. Even after they leave, they return to it, and Plumfield at the end extends that home into a school. Alcott presents family not as perfect but as the place where people learn to love well."
+   },
+   {
+    "k": "lesson",
+    "t": "Deal with anger before it does harm",
+    "b": "Jo's rage after Amy burned her book almost cost Amy her life on the ice. Marmee's confession that she struggles with her own temper shows that anger can be managed with daily effort. Name what makes you angry and decide in advance how you will respond."
+   },
+   {
+    "k": "lesson",
+    "t": "Give what you value most",
+    "b": "Jo sold her hair, her one vanity, to pay for Marmee's journey. Generosity means most when it costs us something we care about. Think of a gift of time or attention that would actually be a sacrifice, and offer it to someone who needs it."
+   },
+   {
+    "k": "lesson",
+    "t": "Be honest even in love",
+    "b": "Jo refuses Laurie because she knows she could not make him happy, though it breaks both their hearts. Telling the truth about your feelings, even when it hurts, is kinder in the long run than saying yes to please someone."
+   },
+   {
+    "k": "lesson",
+    "t": "Know your talent and your limits",
+    "b": "Amy realises she has talent but not genius and chooses another path without bitterness. Assessing yourself honestly is not defeat; it frees you to put your energy where it will count most."
+   },
+   {
+    "k": "lesson",
+    "t": "Write from your own life",
+    "b": "Jo's sensational stories earned money, but her best work came when she wrote simply and truthfully about what she knew. Whatever you create, your own experience and voice are often more valuable than imitating what seems popular."
+   },
+   {
+    "k": "lesson",
+    "t": "Make home a place people want to be",
+    "b": "Meg nearly loses her husband's company by pouring everything into the twins. Marmee's advice is to make home welcoming for everyone in it. Small daily attention to the people you live with is what turns a house into a home."
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Each March sister carries her own burden: Meg's longing for luxury, Jo's temper, Beth's shyness, Amy's vanity. What is yours, and what is one small step you could take today, like the girls' Christmas resolutions, to carry it a little better?"
+   }
+  ]
+ },
+ {
+  "id": "day-59",
+  "label": "Day 59",
+  "title": "A Passage to India",
+  "author": "E. M. Forster",
+  "year": 1924,
+  "minutes": 11,
+  "added": "2026-12-27",
+  "cards": [
+   {
+    "k": "preview",
+    "t": "What you'll learn",
+    "b": "If you remember nothing else, remember this:",
+    "pts": [
+     {
+      "h": "Friendship cannot fully cross a divide of power",
+      "d": "Aziz and Fielding's bond breaks under empire, and the land itself says not yet."
+     },
+     {
+      "h": "Fear turns people into tribes",
+      "d": "after the caves, the British and Indians rally to their own before any evidence."
+     },
+     {
+      "h": "Honest doubt can be the bravest act",
+      "d": "Adela withdraws her charge in court, freeing Aziz and losing her place in society."
+     },
+     {
+      "h": "Some mysteries resist explanation",
+      "d": "we never learn what happened in the Marabar Caves, only what people believed."
+     }
+    ]
+   },
+   {
+    "k": "story",
+    "t": "Chandrapore under the Raj",
+    "b": "British India in the early 1920s. Chandrapore is an ordinary town on the Ganges, its Indian quarter crowded and shabby, its British civil station laid out neatly on higher ground. The two worlds barely meet. Dr. Aziz, a young Muslim widower and physician, talks with friends over dinner about whether it is possible to be friends with an Englishman. They agree it is possible only in England. Called away by his British superior, Major Callendar, who has left before Aziz arrives, Aziz is insulted when two Englishwomen take his carriage without asking. He wanders into a mosque to cool his anger."
+   },
+   {
+    "k": "story",
+    "t": "A meeting in the mosque",
+    "b": "In the moonlit mosque Aziz finds an elderly Englishwoman and, assuming she is disrespectful, scolds her for wearing shoes. She has, in fact, taken them off. She is Mrs. Moore, newly arrived to visit her son Ronny Heaslop, the town magistrate. With her is Adela Quested, a young woman who has come to decide whether to marry Ronny. Aziz and Mrs. Moore talk openly and warmly, and he is moved that she treats him as a person, not as a subject. She tells him plainly that she does not like Mrs. Callendar either. A friendship begins."
+   },
+   {
+    "k": "story",
+    "t": "The bridge party",
+    "b": "Adela wants to see the real India. The Collector, Mr. Turton, holds a bridge party, meant to bridge the gap between British and Indian society. It is a failure: the Indians stand on one side of the lawn, the English on the other, and the British women are condescending. Only Cyril Fielding, the principal of the government college, treats the Indians as equals. He invites Adela and Mrs. Moore to tea with a Hindu colleague, Professor Godbole, and Aziz. Mrs. Moore is troubled by her son's arrogance; Ronny says the British are not in India to be pleasant."
+   },
+   {
+    "k": "story",
+    "t": "Tea at Fielding's",
+    "b": "At Fielding's house, Aziz and Fielding take to each other at once. Aziz, eager to please, impulsively invites the ladies to visit the famous Marabar Caves, about twenty miles from town, although he knows little about them himself. Godbole sings a strange Hindu song about calling on the god Krishna, who does not come. Ronny arrives and rudely breaks up the gathering. Later, during a car accident on the road, Adela and Ronny feel close and become engaged. The engagement is more a habit of mind than a passion."
+   },
+   {
+    "k": "story",
+    "t": "Fielding and Aziz",
+    "b": "Aziz falls ill and Fielding visits him. Aziz, wishing to prove his trust, shows Fielding a photograph of his late wife, an intimate gesture for a Muslim man. The two men become real friends, though misunderstandings simmer: Aziz is emotional and quick to take offence, Fielding rational and reserved. Fielding is an outsider among the British, a free-thinking man who has little patience with their snobbery. Their friendship is the novel's test case: can an Englishman and an Indian be friends while one rules and the other is ruled?"
+   },
+   {
+    "k": "story",
+    "t": "The Marabar Caves",
+    "b": "Aziz organises an elaborate expedition at great expense. Fielding and Godbole miss the train because Godbole prays too long. At the caves, Mrs. Moore is overwhelmed in the first cave by the crush of people and by an echo that turns every sound, whether a word or a cry, into the same dull boom. The echo seems to say that everything exists and nothing has value. She loses interest in everything, even in God, and stays behind. Aziz, a guide and Adela climb on to explore more caves."
+   },
+   {
+    "k": "story",
+    "t": "Something happens in a cave",
+    "b": "As they climb, Adela asks Aziz, innocently, whether he has more than one wife, and he is offended. He steps into a cave to recover, and when he comes out Adela has vanished. He finds her field glasses with a broken strap. Then he sees her far below, getting into a car belonging to Miss Derek, an Englishwoman who has just arrived. Adela returns to town in a state of shock. Aziz, cheerful and unaware, comes back to Chandrapore with Mrs. Moore and Fielding and is arrested on the platform, accused of assaulting Adela in a cave."
+   },
+   {
+    "k": "quote",
+    "t": "The echo in the cave",
+    "q": "Everything exists, and nothing has any value: every sound, holy or foul, becomes the same hollow boom.",
+    "b": "This is a paraphrase of what the Marabar echo seems to say to Mrs. Moore, not a quotation from the novel. It is the novel's turning point, the moment meaning itself collapses for her."
+   },
+   {
+    "k": "story",
+    "t": "The town divides",
+    "b": "The British community closes ranks. Adela is regarded as a victim, Aziz as proof that Indians cannot be trusted. Fielding, convinced of Aziz's innocence, resigns from the club after a heated meeting and sides with the Indians, which the British treat as betrayal. Mrs. Moore, sunk in apathy since the caves, says she knows Aziz is innocent but will not testify. Ronny, embarrassed, sends her back to England. She dies on the voyage, and her name becomes a rallying cry among Indians, who chant it outside the court."
+   },
+   {
+    "k": "story",
+    "t": "The trial",
+    "b": "The trial is held during the hottest season. The courtroom is crowded and tense, with an Indian magistrate, Mr. Das, presiding. The prosecution, led by the police superintendent McBryde, presents its case. Then Adela takes the stand. As she answers questions and recalls the caves in detail, her mind clears, and she realises that she is not sure what happened; perhaps nothing did. She withdraws the charge. The court erupts. Aziz is freed, the Indians celebrate wildly, and the British, enraged, shun Adela as a traitor."
+   },
+   {
+    "k": "story",
+    "t": "Aftermath and estrangement",
+    "b": "Adela has nowhere to go and stays at Fielding's college. He comes to respect her honesty, and they speculate about what happened in the cave: perhaps the guide, perhaps an echo, perhaps a hallucination. Ronny breaks off the engagement, and she returns to England. Aziz, bitter, wants Adela to pay heavy compensation, but Fielding persuades him to waive it in Mrs. Moore's memory. Yet suspicion grows between the friends. Aziz believes rumours that Fielding plans to marry Adela for her money, and when Fielding leaves for England, they part coldly."
+   },
+   {
+    "k": "story",
+    "t": "Mau and the festival",
+    "b": "Two years later, Aziz is a doctor in Mau, a Hindu princely state, working for the Rajah, with Godbole as minister of education. He has turned against the English and writes poems about India free. Fielding arrives on an official visit with his new wife, who is not Adela but Stella, Mrs. Moore's daughter, and her brother Ralph. The misunderstanding clears. During the great Hindu festival celebrating Krishna's birth, two boats collide on the water amid the celebrations, tipping Aziz, Fielding, Stella and Ralph into the lake, and something like reconciliation follows."
+   },
+   {
+    "k": "story",
+    "t": "Not yet, not there",
+    "b": "Before Fielding leaves, he and Aziz go riding together. They are friends again, yet politics stand between them. Aziz shouts that the English must leave India; only then can they be friends. Fielding asks why they cannot be friends now, as they both want it. But the horses swerve apart, and the earth itself, the rocks, the temples, the birds and the sky, seems to say: not yet, and not here. The novel ends on that refusal, suggesting that friendship across the imperial divide must wait for a different world."
+   },
+   {
+    "k": "character",
+    "t": "Dr. Aziz: warm, proud, wounded",
+    "b": "Aziz is generous, impulsive and sensitive, eager for friendship with the English and hurt by their contempt. After his false arrest, his warmth hardens into nationalist anger. Forster shows him not as a symbol but as a vivid, contradictory man, and uses his changing feelings to trace what empire does to personal relationships."
+   },
+   {
+    "k": "character",
+    "t": "Fielding and Adela: two honest English people",
+    "b": "Fielding is the liberal Englishman who believes in individual friendship across race, and pays socially for his loyalty to Aziz. Adela, earnest and plain, wants to understand India but cannot see it clearly. Her courage at the trial in admitting her doubt makes her an unexpected moral hero, though she remains isolated by it."
+   },
+   {
+    "k": "character",
+    "t": "Mrs. Moore and Godbole: the mystics",
+    "b": "Mrs. Moore, kind and intuitive, connects instantly with Aziz, but the cave echo empties her of faith and will. Professor Godbole, calm and unknowable, embodies a Hindu vision of unity and love beyond reason. Together they point to a spiritual dimension of India that the British administrators, and even Fielding, cannot grasp."
+   },
+   {
+    "k": "theme",
+    "t": "Can friendship cross the empire?",
+    "b": "Aziz's dinner-table question opens the novel and its final scene answers: not yet. Forster suggests that personal goodwill cannot overcome the inequality of rule. While one people governs another, even the best friendships are poisoned by suspicion and pride."
+   },
+   {
+    "k": "theme",
+    "t": "Muddle and mystery",
+    "b": "Fielding calls India a muddle; Godbole sees it as a mystery. We never learn what happened in the cave. The novel resists neat explanations, showing how people project fears and prejudices onto uncertainty. The echo, the caves and the festival all suggest a reality larger than British order or Western reason."
+   },
+   {
+    "k": "theme",
+    "t": "Prejudice and group loyalty",
+    "b": "The moment Aziz is accused, both communities rally to their own. The British assume his guilt and the Indians his innocence, before any evidence. Forster shows how quickly fear turns individuals into members of a tribe, and how hard it is for anyone, like Fielding or Adela, to stand alone for the truth."
+   },
+   {
+    "k": "lesson",
+    "t": "Don't let the group decide your verdict",
+    "b": "The British club convicted Aziz before the trial began. When everyone around you is certain, especially about someone from another group, slow down and look at the evidence. Like Fielding, you may have to stand apart to be fair."
+   },
+   {
+    "k": "lesson",
+    "t": "Admit doubt, even at a cost",
+    "b": "Adela realised in court that she was not sure what had happened and said so, ending her place in English society. Admitting uncertainty can be costly, but it can also save an innocent person. Be willing to say I was wrong, or I don't know, when it matters."
+   },
+   {
+    "k": "lesson",
+    "t": "Small courtesies build bridges",
+    "b": "Mrs. Moore's simple respect in the mosque won Aziz's friendship immediately, while the bridge party's condescension pushed people apart. In meeting someone from a different background, ordinary kindness and genuine interest matter more than formal gestures."
+   },
+   {
+    "k": "lesson",
+    "t": "Suspicion can undo a friendship",
+    "b": "Aziz believed rumours about Fielding's marriage without asking him. When you hear something troubling about a friend, ask them directly before you act. Many misunderstandings dissolve when spoken aloud."
+   },
+   {
+    "k": "lesson",
+    "t": "Some things must change before people can",
+    "b": "Aziz tells Fielding they cannot be friends until India is free. Goodwill alone cannot fix every relationship when the situation itself is unequal. Sometimes the kind thing is to work on the structure, not only the personal bond."
+   },
+   {
+    "k": "lesson",
+    "t": "Live with what you cannot explain",
+    "b": "We never learn what happened in the Marabar Caves. Life often leaves questions unanswered. Instead of forcing a tidy explanation that fits our fears, Forster invites us to accept mystery and act fairly within it."
+   },
+   {
+    "k": "reflect",
+    "t": "Something to think about today",
+    "b": "Aziz asks whether he and Fielding can be friends while one people rules the other. Is there a relationship in your life where an imbalance of power makes true friendship difficult? What would have to change, in the situation or in you, for it to be not yet but soon?"
+   }
+  ]
  }
 ]
