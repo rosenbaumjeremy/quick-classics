@@ -38,17 +38,37 @@ function renderLibrary(s){
   const all = SORT === "latest"
     ? BOOKS[s].map((l, i) => ({l, i})).sort((a, b) => (b.l.added || "").localeCompare(a.l.added || "") || b.i - a.i).map(x => x.l)
     : [...BOOKS[s]].sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
-  const list = q ? all.filter(l => fold([l.title, l.subtitle, l.author, l.category].join(" ")).includes(q)) : all;
+  // non-fiction can be narrowed to one type (category); the choice is remembered on this device
+  const types = $("types");
+  types.hidden = s !== "nonfiction";
+  let pool = all;
+  if (s === "nonfiction") {
+    const count = {};
+    for (const l of all) if (l.category) count[l.category] = (count[l.category] || 0) + 1;
+    const cats = Object.keys(count).sort((a, b) => a.localeCompare(b));
+    if (TYPE && !count[TYPE]) TYPE = "";
+    types.innerHTML = '<span>Type</span>' + ["", ...cats].map(c => `<button type="button" data-type="${esc(c)}" aria-pressed="${c === TYPE}">${c ? esc(c) : "All"} <small>${c ? count[c] : all.length}</small></button>`).join("");
+    types.querySelectorAll("button").forEach(b => b.onclick = () => {
+      TYPE = b.dataset.type;
+      try { localStorage.setItem("qc-type", TYPE); } catch(e) {}
+      renderLibrary(shelf);
+    });
+    if (TYPE) pool = all.filter(l => l.category === TYPE);
+  }
+  const list = q ? pool.filter(l => fold([l.title, l.subtitle, l.author, l.category].join(" ")).includes(q)) : pool;
   $("grid").innerHTML = list.length ? list.map((l, i) => `<a class="tile g${i % 4}" href="#${esc(l.id)}">
       <span class="day">${esc(l.category || l.label)} · ${esc(l.minutes)} min</span>
       <h2>${esc(l.title)}</h2><span class="by">${esc(l.author)} · ${esc(l.span || yr(l.year))}</span>
       <span class="n">${l.cards.length} ideas</span></a>`).join("")
-    : `<p class="note">${all.length ? `No books match “${esc($("q").value.trim())}”.` : "No books on this shelf yet."}</p>`;
+    : `<p class="note">${pool.length ? `No books match “${esc($("q").value.trim())}”${s === "nonfiction" && TYPE ? ` in ${esc(TYPE)}` : ""}.` : "No books on this shelf yet."}</p>`;
 }
 // case- and accent-insensitive matching; titles sort A–Z ignoring a leading "The", "A" or "An"
 const fold = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const sortKey = t => fold(t).replace(/^(the|an|a)\s+/, "");
 $("q").addEventListener("input", () => renderLibrary(shelf));
+// non-fiction type filter ("" = all types), remembered on this device
+let TYPE = "";
+try { TYPE = localStorage.getItem("qc-type") || ""; } catch(e) {}
 // library sort order, remembered on this device
 let SORT = "alpha";
 try { if (localStorage.getItem("qc-sort") === "latest") SORT = "latest"; } catch(e) {}

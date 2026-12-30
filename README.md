@@ -18,8 +18,8 @@ Every deck opens with a `preview` card ("What you'll learn"): `"b"` is a one-lin
 ## Adding a non-fiction book
 
 Non-fiction has its own shelf (`#nonfiction`) and file, `site/data/nonfiction.json`, so the daily
-classics routine never touches it. Entries add a `category` (shown on the tile; used later to split
-the shelf into sub-categories) and an optional `subtitle`:
+classics routine never touches it. Entries add a `category` (shown on the tile and used for the
+shelf's Type filter; any new category gets its own filter button automatically) and an optional `subtitle`:
 
 ```json
 { "id": "blink", "label": "Book 1", "category": "Psychology", "title": "Blink",
