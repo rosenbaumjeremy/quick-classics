@@ -89,6 +89,56 @@ Use today's date in Israel (`TZ=Asia/Jerusalem date +%F`).
 | 65 | The Undoing Project | Michael Lewis | Memoir & Biography |
 | 66 | Moneyball | Michael Lewis | Business |
 | 67 | The Federalist Papers | Alexander Hamilton, James Madison & John Jay | History |
+| 69 | The Double Helix | James D. Watson | Science |
+| 70 | The Autobiography of Malcolm X | Malcolm X & Alex Haley | Memoir & Biography |
+| 71 | Thinking in Bets | Annie Duke | Psychology |
+| 72 | The Histories | Herodotus | History |
+| 73 | Nicomachean Ethics | Aristotle | Philosophy |
+| 74 | Capital in the Twenty-First Century | Thomas Piketty | Economics |
+| 75 | High Output Management | Andrew S. Grove | Business |
+| 76 | Bowling Alone | Robert D. Putnam | Society |
+| 77 | Getting Things Done | David Allen | Self-Improvement |
+| 78 | The Immortal Life of Henrietta Lacks | Rebecca Skloot | Science |
+| 79 | Alexander Hamilton | Ron Chernow | Memoir & Biography |
+| 80 | Stumbling on Happiness | Daniel Gilbert | Psychology |
+| 81 | History of the Peloponnesian War | Thucydides | History |
+| 82 | The Social Contract | Jean-Jacques Rousseau | Philosophy |
+| 83 | The Road to Serfdom | F. A. Hayek | Economics |
+| 84 | Shoe Dog | Phil Knight | Business |
+| 85 | The Death and Life of Great American Cities | Jane Jacobs | Society |
+| 86 | Mastery | Robert Greene | Self-Improvement |
+| 87 | The Sixth Extinction | Elizabeth Kolbert | Science |
+| 88 | The Power Broker | Robert A. Caro | Memoir & Biography |
+| 89 | Drive | Daniel H. Pink | Psychology |
+| 90 | The Silk Roads | Peter Frankopan | History |
+| 91 | On Liberty | John Stuart Mill | Philosophy |
+| 92 | Capitalism and Freedom | Milton Friedman | Economics |
+| 93 | The Hard Thing About Hard Things | Ben Horowitz | Business |
+| 94 | Nickel and Dimed | Barbara Ehrenreich | Society |
+| 95 | Four Thousand Weeks | Oliver Burkeman | Self-Improvement |
+| 96 | A Short History of Nearly Everything | Bill Bryson | Science |
+| 97 | Churchill: Walking with Destiny | Andrew Roberts | Memoir & Biography |
+| 98 | The Body Keeps the Score | Bessel van der Kolk | Psychology |
+| 99 | The Warmth of Other Suns | Isabel Wilkerson | History |
+| 100 | Letters from a Stoic | Seneca | Philosophy |
+| 101 | Misbehaving | Richard H. Thaler | Economics |
+| 102 | Built to Last | Jim Collins & Jerry I. Porras | Business |
+| 103 | Amusing Ourselves to Death | Neil Postman | Society |
+| 104 | So Good They Can't Ignore You | Cal Newport | Self-Improvement |
+| 105 | What Is Life? | Erwin Schrödinger | Science |
+| 106 | I Know Why the Caged Bird Sings | Maya Angelou | Memoir & Biography |
+| 107 | Obedience to Authority | Stanley Milgram | Psychology |
+| 108 | SPQR | Mary Beard | History |
+| 109 | The Second Sex | Simone de Beauvoir | Philosophy |
+| 110 | The Worldly Philosophers | Robert L. Heilbroner | Economics |
+| 111 | The Everything Store | Brad Stone | Business |
+| 112 | Evicted | Matthew Desmond | Society |
+| 113 | The Courage to Be Disliked | Ichiro Kishimi & Fumitake Koga | Self-Improvement |
+| 114 | The Elegant Universe | Brian Greene | Science |
+| 115 | Grant | Ron Chernow | Memoir & Biography |
+| 116 | Emotional Intelligence | Daniel Goleman | Psychology |
+| 117 | The Making of the Atomic Bomb | Richard Rhodes | History |
+| 118 | Tao Te Ching | Laozi | Philosophy |
 
 ## Step 2: write the lesson
 
